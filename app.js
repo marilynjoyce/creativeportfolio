@@ -1,10 +1,11 @@
-const {territories, topics, works, filmIds} = window.portfolioData;
+const {territories, topics, works, filmIds, tvFilmIds = filmIds} = window.portfolioData;
 const $ = selector => document.querySelector(selector);
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 const smallScreen = matchMedia('(max-width: 600px)');
 const territoryById = new Map(territories.map(t => [t.id, t]));
 const workById = new Map(works.map(w => [w.id, w]));
 const films = filmIds.map(id => workById.get(id));
+const tvFilms = tvFilmIds.map(id => workById.get(id));
 const tagName = id => topics.find(t => t.id === id)?.name || works.flatMap(w => w.tags).find(t => t.id === id)?.name || id;
 const image = work => work.img ? `assets/${work.img}.jpg` : null;
 const mediumIcons = {films:'▸',commentary:'↗',music:'♪',gaming:'✳',projects:'⌘',writing:'≡'};
@@ -56,12 +57,12 @@ dialog.addEventListener('click',event=>{
   if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)dialog.close();
 });
 
-// Selected films remain a direct route into the four native video players.
+// Selected films and documentaries share the existing player and topic collection.
 films.forEach((film,i)=>{
   const button=document.createElement('button');button.className='film-card';button.setAttribute('aria-label',`Watch ${film.title}`);
   const cover=document.createElement('div');cover.className='film-cover';cover.append(makeThumbnail(film,'film-poster'));
   const play=document.createElement('span');play.className='play';play.innerHTML='<span aria-hidden="true"><svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m8 5 11 7-11 7Z"/></svg></span>';
-  const number=document.createElement('span');number.className='film-number mono';number.textContent=`0${i+1} / SHORT FILM`;cover.append(play,number);
+  const number=document.createElement('span');number.className='film-number mono';number.textContent=`${String(i+1).padStart(2,'0')} / ${(film.filmType||'short film').toUpperCase()}`;cover.append(play,number);
   const caption=document.createElement('div');caption.className='film-caption';
   const details=document.createElement('div'),title=document.createElement('h3'),tags=document.createElement('p'),arrow=document.createElement('span');
   title.textContent=film.title;tags.className='mono';tags.textContent=film.tags.slice(0,3).map(t=>t.name).join(' / ');arrow.append(arrowIcon());
@@ -71,17 +72,17 @@ films.forEach((film,i)=>{
 // Keep the room scene and its four TV channels.
 function updateTVControl(){ $('#tv-motion').textContent=$('#room-video').paused?'play video':'pause video'; }
 function setTV(index){
-  currentFilm=index;const film=films[index],video=$('#room-video');
+  currentFilm=index;const film=tvFilms[index],video=$('#room-video');
   $('#tv-poster').src=image(film);$('#tv-poster').alt=film.title+' on the TV';$('#tv-title').textContent=film.title.toLowerCase();$('#tv-open').setAttribute('aria-label','Watch '+film.title);
   document.querySelectorAll('.channel').forEach((button,i)=>{button.classList.toggle('active',i===index);button.setAttribute('aria-pressed',String(i===index));});
   video.src=film.video;video.poster=image(film);video.hidden=false;video.style.objectFit='contain';$('#tv-poster').hidden=true;$('.tv-play').hidden=true;$('#tv-motion').hidden=false;
   if(!reducedMotion.matches)video.play().catch(updateTVControl);else video.pause();updateTVControl();
 }
-films.forEach((film,i)=>{
+tvFilms.forEach((film,i)=>{
   const button=document.createElement('button');button.className='channel';button.setAttribute('aria-label','Show '+film.title+' on the TV');
   const n=document.createElement('span'),title=document.createElement('span');n.className='mono';n.textContent='0'+(i+1);title.textContent=film.title;button.append(n,title);button.onclick=()=>setTV(i);$('#film-channels').append(button);
 });
-$('#tv-open').onclick=$('#tv-watch').onclick=()=>openWork(films[currentFilm]);
+$('#tv-open').onclick=$('#tv-watch').onclick=()=>openWork(tvFilms[currentFilm]);
 $('#tv-motion').onclick=()=>{const video=$('#room-video');if(video.paused)video.play().catch(updateTVControl);else video.pause();updateTVControl();};
 $('#room-video').addEventListener('play',updateTVControl);$('#room-video').addEventListener('pause',updateTVControl);
 reducedMotion.addEventListener('change',()=>{if(reducedMotion.matches)$('#room-video').pause();});
@@ -115,7 +116,7 @@ function renderCollection(items){
     const main=document.createElement('button');main.className='work-main';main.setAttribute('aria-label',(work.source==='substack'?'Read ':'Watch ')+work.title);main.onclick=()=>openWork(work);main.append(makeThumbnail(work));
     const details=document.createElement('span');details.className='work-body';const title=document.createElement('span');title.className='work-title';title.textContent=work.title;
     const tags=document.createElement('span');tags.className='work-tags';tags.textContent=work.tags.map(t=>t.name).join(' · ');details.append(title,tags);main.append(details);
-    const meta=document.createElement('span');meta.className='work-medium mono';meta.textContent=work.medium==='films'?'film':work.medium;
+    const meta=document.createElement('span');meta.className='work-medium mono';meta.textContent=work.medium==='films'?(work.filmType==='documentary'?'documentary':'film'):work.medium;
     const source=document.createElement('a');source.className='work-source';source.href=work.url;source.target='_blank';source.rel='noopener';source.append(sourceNames[work.source]+' ',arrowIcon());source.setAttribute('aria-label',work.title+' on '+sourceNames[work.source]);
     row.append(main,meta,source);list.append(row);
   }
@@ -168,7 +169,7 @@ function renderTopicPanel(items){
   $('#map-description').textContent=state.topic?'a few things connected to this.':state.territory?territoryById.get(state.territory).description:'Pick a topic. A piece can belong to more than one place.';
   $('#map-count').textContent=`${items.length} ${items.length===1?'matching piece':'matching pieces'}`;
   const picks=state.topic||state.territory||state.medium!=='all'||state.search?items.slice(0,3):[films[0],films[3],workById.get('DdzcdIXJ4-0')];
-  $('#map-picks').replaceChildren(...picks.map(work=>{const button=document.createElement('button');button.className='map-pick';button.append(makeThumbnail(work,'pick-thumbnail'));const text=document.createElement('span');text.textContent=work.title;const small=document.createElement('small');small.textContent=work.medium==='films'?'short film':work.medium;text.append(small);button.append(text);button.onclick=()=>openWork(work);return button;}));
+  $('#map-picks').replaceChildren(...picks.map(work=>{const button=document.createElement('button');button.className='map-pick';button.append(makeThumbnail(work,'pick-thumbnail'));const text=document.createElement('span');text.textContent=work.title;const small=document.createElement('small');small.textContent=work.medium==='films'?(work.filmType||'short film'):work.medium;text.append(small);button.append(text);button.onclick=()=>openWork(work);return button;}));
 }
 function refresh(){
   const items=filteredWorks();renderCollection(items);renderTopicPanel(items);highlight();

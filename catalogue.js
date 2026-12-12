@@ -356,6 +356,148 @@ window.portfolioData = {
   ],
   "works": [
     {
+      "id": "Dgqot2uRaDD",
+      "title": "second naivete",
+      "primary": "life",
+      "tags": [
+        {
+          "id": "noticing",
+          "name": "noticing"
+        },
+        {
+          "id": "change",
+          "name": "change"
+        },
+        {
+          "id": "everyday life",
+          "name": "everyday life"
+        },
+        {
+          "id": "meaning",
+          "name": "meaning"
+        }
+      ],
+      "filmType": "short film",
+      "date": "Dec 7, 2026",
+      "video": "media/second-naivete.mp4",
+      "description": "About finding room for wonder again as an adult.",
+      "medium": "films",
+      "source": "instagram",
+      "url": "https://www.instagram.com/reel/Dgqot2uRaDD/",
+      "img": "film-Dgqot2uRaDD",
+      "format": "Short film · Instagram",
+      "territories": [
+        "life"
+      ]
+    },
+    {
+      "id": "DgOcP4sR4IW",
+      "title": "Exactly, ChatGPT.",
+      "primary": "technology",
+      "tags": [
+        {
+          "id": "ai",
+          "name": "artificial intelligence"
+        },
+        {
+          "id": "identity",
+          "name": "identity"
+        },
+        {
+          "id": "validation",
+          "name": "validation"
+        },
+        {
+          "id": "storytelling",
+          "name": "storytelling"
+        }
+      ],
+      "filmType": "short film",
+      "date": "Nov 26, 2026",
+      "description": "My friend thought my film was about hating my job. ChatGPT got it right.",
+      "medium": "films",
+      "source": "instagram",
+      "url": "https://www.instagram.com/reel/DgOcP4sR4IW/",
+      "img": "film-DgOcP4sR4IW-frame",
+      "format": "Short film · Instagram",
+      "territories": [
+        "technology",
+        "life",
+        "ambition",
+        "art"
+      ]
+    },
+    {
+      "id": "Dfx0SpdRvYd",
+      "title": "league of legends worlds 2026 documentary",
+      "primary": "play",
+      "tags": [
+        {
+          "id": "gaming",
+          "name": "gaming"
+        },
+        {
+          "id": "community",
+          "name": "community"
+        },
+        {
+          "id": "storytelling",
+          "name": "storytelling"
+        }
+      ],
+      "filmType": "documentary",
+      "date": "Nov 15, 2026",
+      "video": "media/league-worlds-2026.mp4",
+      "description": "Three days to become a League of Legends superfan. Worlds 2026.",
+      "medium": "films",
+      "source": "instagram",
+      "url": "https://www.instagram.com/reel/Dfx0SpdRvYd/",
+      "img": "film-Dfx0SpdRvYd",
+      "format": "Documentary · Instagram",
+      "territories": [
+        "play",
+        "art"
+      ]
+    },
+    {
+      "id": "DfZKwiFxGIs",
+      "title": "a study in incompetence (documentary)",
+      "primary": "art",
+      "tags": [
+        {
+          "id": "identity",
+          "name": "identity"
+        },
+        {
+          "id": "creativity",
+          "name": "creativity"
+        },
+        {
+          "id": "validation",
+          "name": "validation"
+        },
+        {
+          "id": "career",
+          "name": "career"
+        }
+      ],
+      "filmType": "documentary",
+      "date": "Nov 6, 2026",
+      "video": "media/study-in-incompetence.mp4",
+      "description": "A short documentary about being afraid to look stupid at something you’re supposed to be good at, and surprisingly okay with being terrible at something new.",
+      "medium": "films",
+      "source": "instagram",
+      "url": "https://www.instagram.com/p/DfZKwiFxGIs/",
+      "img": "film-DfZKwiFxGIs",
+      "format": "Documentary · Instagram",
+      "territories": [
+        "art",
+        "life",
+        "ambition",
+        "technology"
+      ]
+    },
+    {
       "id": "Dd8GGe6R0o0",
       "video": "media/last-thing.mp4",
       "title": "The last time I fell in love",
@@ -1546,6 +1688,16 @@ window.portfolioData = {
     }
   ],
   "filmIds": [
+    "Dgqot2uRaDD",
+    "DgOcP4sR4IW",
+    "Dfx0SpdRvYd",
+    "DfZKwiFxGIs",
+    "Dd8GGe6R0o0",
+    "DdVqk7UxJYt",
+    "Dc8Dyfmxz2D",
+    "Dds1i49xRSJ"
+  ],
+  "tvFilmIds": [
     "Dd8GGe6R0o0",
     "DdVqk7UxJYt",
     "Dc8Dyfmxz2D",

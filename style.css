@@ -88,3 +88,5 @@ header nav[aria-label="Main navigation"] .contact span{display:inline-flex;margi
 @media(max-width:900px){header nav[aria-label="Main navigation"]{gap:22px}}
 @media(max-width:600px){header nav[aria-label="Main navigation"]{gap:13px;font-size:11px}header nav[aria-label="Main navigation"] a[href="#transmissions"]{display:none}header nav[aria-label="Main navigation"] .contact span{display:none}}
 @media(max-width:350px){header nav[aria-label="Main navigation"]{gap:10px;font-size:10px}}
+
+@media(min-width:601px){.film-card:nth-child(even){padding-top:50px}}
