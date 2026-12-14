@@ -69,7 +69,8 @@ function renderFilms(type='all'){
   const caption=document.createElement('div');caption.className='film-caption';
   const details=document.createElement('div'),title=document.createElement('h3'),tags=document.createElement('p'),arrow=document.createElement('span');
   title.textContent=film.title;tags.className='mono';tags.textContent=film.tags.slice(0,3).map(t=>t.name).join(' / ');arrow.append(arrowIcon());
-  details.append(title,tags);caption.append(details,arrow);button.append(cover,caption);button.onclick=()=>openWork(film);$('#film-grid').append(button);
+  const description=document.createElement('p');description.className='film-description';description.textContent=film.description||'';
+  details.append(title,description,tags);caption.append(details,arrow);button.append(cover,caption);button.onclick=()=>openWork(film);$('#film-grid').append(button);
   });
   $('#film-count').textContent=`${visible.length} ${type==='documentary'?'documentaries':type==='short film'?'short films':'films'}`;
 }
