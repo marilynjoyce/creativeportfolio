@@ -37,3 +37,7 @@ On phones the illustrated room fills the viewport, with the TV aligned to its ar
 The filmIds array is the owner’s permanent display order. Append future films after the current eight; never sort by publication date. The TV uses the same eight choices and defaults to I thought it would feel different. Category filtering retains each film’s original number.
 
 Exactly, ChatGPT. uses the supplied original MOV, converted to H.264/AAC with sound, and a fall-leaves montage thumbnail. Tags follow the owner’s latest descriptions. Writing shows the six newest published essays, with the December 3 essay replacing the oldest May 19 entry.
+
+## Talking-head selection
+
+Added eight Instagram talking-head posts published October 30–December 13, 2026, based on author captions and covers. They share local thumbnails across graph previews and collection entries, and connect to existing topic nodes. Film numbering and TV order are unchanged. Instagram commentary uses official embeds; original files can replace them with direct playback. No recurring import is enabled.

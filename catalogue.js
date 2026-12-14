@@ -632,6 +632,248 @@ window.portfolioData = {
       "filmType": "short film"
     },
     {
+      "id": "Dg6LBwCRAd1",
+      "title": "somebody has to make the magic now",
+      "date": "Dec 13, 2026",
+      "primary": "life",
+      "tags": [
+        {
+          "id": "noticing",
+          "name": "noticing"
+        },
+        {
+          "id": "identity",
+          "name": "identity"
+        },
+        {
+          "id": "community",
+          "name": "community"
+        }
+      ],
+      "territories": [
+        "life",
+        "play"
+      ],
+      "medium": "commentary",
+      "source": "instagram",
+      "url": "https://www.instagram.com/mareomni/reel/Dg6LBwCRAd1/",
+      "img": "ig-Dg6LBwCRAd1",
+      "format": "Talking head · Instagram",
+      "description": "somebody has to make the magic now "
+    },
+    {
+      "id": "DgboV8txGHX",
+      "title": "productive on paper",
+      "date": "Dec 1, 2026",
+      "primary": "ambition",
+      "tags": [
+        {
+          "id": "optimization",
+          "name": "optimization"
+        },
+        {
+          "id": "community",
+          "name": "community"
+        },
+        {
+          "id": "time",
+          "name": "time"
+        }
+      ],
+      "territories": [
+        "ambition",
+        "life"
+      ],
+      "medium": "commentary",
+      "source": "instagram",
+      "url": "https://www.instagram.com/mareomni/reel/DgboV8txGHX/",
+      "img": "ig-DgboV8txGHX",
+      "format": "Talking head · Instagram",
+      "description": "productive on paper\n\ncontext switching feels like progress, until you leave feeling like you talked to no one."
+    },
+    {
+      "id": "DgVvpjAyX-w",
+      "title": "how discord solved adult friendships",
+      "date": "Nov 29, 2026",
+      "primary": "play",
+      "tags": [
+        {
+          "id": "community",
+          "name": "community"
+        },
+        {
+          "id": "gaming",
+          "name": "gaming"
+        },
+        {
+          "id": "tech culture",
+          "name": "tech culture"
+        }
+      ],
+      "territories": [
+        "play",
+        "technology",
+        "life"
+      ],
+      "medium": "commentary",
+      "source": "instagram",
+      "url": "https://www.instagram.com/mareomni/reel/DgVvpjAyX-w/",
+      "img": "ig-DgVvpjAyX-w",
+      "format": "Talking head · Instagram",
+      "description": "how discord solved adult friendships "
+    },
+    {
+      "id": "DgRXwFVRoAA",
+      "title": "who gets the credit in the age of AI?",
+      "date": "Nov 27, 2026",
+      "primary": "technology",
+      "tags": [
+        {
+          "id": "ai",
+          "name": "artificial intelligence"
+        },
+        {
+          "id": "authenticity",
+          "name": "authenticity"
+        },
+        {
+          "id": "creativity",
+          "name": "creativity"
+        }
+      ],
+      "territories": [
+        "technology",
+        "art"
+      ],
+      "medium": "commentary",
+      "source": "instagram",
+      "url": "https://www.instagram.com/mareomni/reel/DgRXwFVRoAA/",
+      "img": "ig-DgRXwFVRoAA",
+      "format": "Talking head · Instagram",
+      "description": "who gets the credit in the age of AI?\n\nthe finished product tells you less and less about the person behind it"
+    },
+    {
+      "id": "DgEyt1xRUiH",
+      "title": "the worst of the best",
+      "date": "Nov 22, 2026",
+      "primary": "ambition",
+      "tags": [
+        {
+          "id": "success",
+          "name": "success"
+        },
+        {
+          "id": "validation",
+          "name": "validation"
+        },
+        {
+          "id": "identity",
+          "name": "identity"
+        }
+      ],
+      "territories": [
+        "ambition",
+        "life"
+      ],
+      "medium": "commentary",
+      "source": "instagram",
+      "url": "https://www.instagram.com/mareomni/reel/DgEyt1xRUiH/",
+      "img": "ig-DgEyt1xRUiH",
+      "format": "Talking head · Instagram",
+      "description": "the worst of the best\n\ni was good enough to compete at everything, but never good enough to win at anything. but being mediocre is lowk goated too 🧌"
+    },
+    {
+      "id": "DgCGFj4RVl7",
+      "title": "the art we never make",
+      "date": "Nov 21, 2026",
+      "primary": "art",
+      "tags": [
+        {
+          "id": "creativity",
+          "name": "creativity"
+        },
+        {
+          "id": "authenticity",
+          "name": "authenticity"
+        },
+        {
+          "id": "storytelling",
+          "name": "storytelling"
+        }
+      ],
+      "territories": [
+        "art",
+        "technology"
+      ],
+      "medium": "commentary",
+      "source": "instagram",
+      "url": "https://www.instagram.com/mareomni/reel/DgCGFj4RVl7/",
+      "img": "ig-DgCGFj4RVl7",
+      "format": "Talking head · Instagram",
+      "description": "the art we never make\n\nlow effort content going viral isn’t the scary part, the scary part is what it convinces creators to stop making.\n\nWildwood took 16 years and I really hope this extreme dedication to human-made art continues in some ways."
+    },
+    {
+      "id": "DftFtwlxGeJ",
+      "title": "does a stable job make it harder to pursue your dreams?",
+      "date": "Nov 13, 2026",
+      "primary": "ambition",
+      "tags": [
+        {
+          "id": "optimization",
+          "name": "optimization"
+        },
+        {
+          "id": "success",
+          "name": "success"
+        },
+        {
+          "id": "identity",
+          "name": "identity"
+        }
+      ],
+      "territories": [
+        "ambition",
+        "technology",
+        "art"
+      ],
+      "medium": "commentary",
+      "source": "instagram",
+      "url": "https://www.instagram.com/mareomni/reel/DftFtwlxGeJ/",
+      "img": "ig-DftFtwlxGeJ",
+      "format": "Talking head · Instagram",
+      "description": "i have a theory that a stable job makes it harder to pursue your dreams.\n\ncompletely hypothetical btw\n\nwould you stay one more year?"
+    },
+    {
+      "id": "DfJSrTDNO1m",
+      "title": "when competence becomes safety",
+      "date": "Oct 30, 2026",
+      "primary": "ambition",
+      "tags": [
+        {
+          "id": "validation",
+          "name": "validation"
+        },
+        {
+          "id": "identity",
+          "name": "identity"
+        },
+        {
+          "id": "computer science",
+          "name": "computer science"
+        }
+      ],
+      "territories": [
+        "ambition",
+        "technology"
+      ],
+      "medium": "commentary",
+      "source": "instagram",
+      "url": "https://www.instagram.com/mareomni/reel/DfJSrTDNO1m/",
+      "img": "ig-DfJSrTDNO1m",
+      "format": "Talking head · Instagram",
+      "description": "when competence becomes safety\n\nnot afraid of failing. just afraid of being seen failing.\nberkeley cs played a role too"
+    },
+    {
       "id": "Dei67GZxu9_",
       "title": "Is ChatGPT enabling your indecisiveness?",
       "img": "7f113dddc3bf1852",
