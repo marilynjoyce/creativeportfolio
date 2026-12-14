@@ -32,6 +32,8 @@ This remains a preview draft; no public deployment or merge has been performed.
 
 On phones the illustrated room fills the viewport, with the TV aligned to its artwork and social links at the bottom. All interface arrows are lightweight SVGs to avoid platform emoji rendering. Writing reuses the six published entries as cream paper previews, with a featured essay and restrained desktop overlap; mobile uses a readable vertical stack. Paper transitions respect reduced motion. The About section uses the owner’s supplied copy.
 
-## December film additions
+## Film order and updates
 
-Eight films appear by default, with an all / short films / documentaries picker. League of Legends Worlds 2026 and A Study in Incompetence are the two documentaries; their titles omit redundant format labels. All eight use direct MP4 playback. Exactly, ChatGPT. currently has no audio in the available Instagram source, confirmed on a fresh retry; its original export is needed to restore sound. The TV retains its original four channels and default film.
+The filmIds array is the owner’s permanent display order. Append future films after the current eight; never sort by publication date. The TV uses the same eight choices and defaults to I thought it would feel different. Category filtering retains each film’s original number.
+
+Exactly, ChatGPT. uses the supplied original MOV, converted to H.264/AAC with sound, and a fall-leaves montage thumbnail. Tags follow the owner’s latest descriptions. Writing shows the six newest published essays, with the December 3 essay replacing the oldest May 19 entry.

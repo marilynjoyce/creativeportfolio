@@ -356,147 +356,75 @@ window.portfolioData = {
   ],
   "works": [
     {
-      "id": "Dgqot2uRaDD",
-      "title": "second naivete",
+      "id": "Dc8Dyfmxz2D",
+      "video": "media/it-would-feel-different.mp4",
+      "title": "I thought it would feel different.",
+      "img": "8b0f973374d834e4",
+      "description": "I got the degree. The job. The promotion. A tiny film about what happens when you try to optimize your way into feeling alive.",
+      "format": "Cinematic short",
+      "primary": "ambition",
+      "tags": [
+        {
+          "id": "optimization",
+          "name": "optimization"
+        },
+        {
+          "id": "fulfillment",
+          "name": "fulfillment"
+        },
+        {
+          "id": "career",
+          "name": "career"
+        },
+        {
+          "id": "storytelling",
+          "name": "storytelling"
+        },
+        {
+          "id": "emotion",
+          "name": "emotional resonance"
+        }
+      ],
+      "medium": "films",
+      "source": "instagram",
+      "url": "https://www.instagram.com/reel/Dc8Dyfmxz2D/",
+      "territories": [
+        "ambition",
+        "technology",
+        "art",
+        "music"
+      ],
+      "filmType": "short film"
+    },
+    {
+      "id": "DdVqk7UxJYt",
+      "video": "media/wrong-exit.mp4",
+      "title": "Took the wrong exit. Saw more.",
+      "img": "e9bbdd35442e0f09",
+      "description": "A wrong turn, a different way of seeing.",
+      "format": "Cinematic short",
       "primary": "life",
       "tags": [
+        {
+          "id": "presence",
+          "name": "presence"
+        },
         {
           "id": "noticing",
           "name": "noticing"
         },
         {
-          "id": "change",
-          "name": "change"
-        },
-        {
           "id": "everyday life",
           "name": "everyday life"
-        },
-        {
-          "id": "meaning",
-          "name": "meaning"
         }
       ],
-      "filmType": "short film",
-      "date": "Dec 7, 2026",
-      "video": "media/second-naivete.mp4",
-      "description": "About finding room for wonder again as an adult.",
       "medium": "films",
       "source": "instagram",
-      "url": "https://www.instagram.com/reel/Dgqot2uRaDD/",
-      "img": "film-Dgqot2uRaDD",
-      "format": "Short film · Instagram",
+      "url": "https://www.instagram.com/reel/DdVqk7UxJYt/",
       "territories": [
         "life"
-      ]
-    },
-    {
-      "id": "DgOcP4sR4IW",
-      "title": "Exactly, ChatGPT.",
-      "primary": "technology",
-      "tags": [
-        {
-          "id": "ai",
-          "name": "artificial intelligence"
-        },
-        {
-          "id": "identity",
-          "name": "identity"
-        },
-        {
-          "id": "validation",
-          "name": "validation"
-        },
-        {
-          "id": "storytelling",
-          "name": "storytelling"
-        }
       ],
-      "filmType": "short film",
-      "date": "Nov 26, 2026",
-      "description": "My friend thought my film was about hating my job. ChatGPT got it right.",
-      "medium": "films",
-      "source": "instagram",
-      "url": "https://www.instagram.com/reel/DgOcP4sR4IW/",
-      "img": "film-DgOcP4sR4IW-frame",
-      "format": "Short film · Instagram",
-      "territories": [
-        "technology",
-        "life",
-        "ambition",
-        "art"
-      ],
-      "video": "media/exactly-chatgpt.mp4"
-    },
-    {
-      "id": "Dfx0SpdRvYd",
-      "title": "league of legends worlds 2026",
-      "primary": "play",
-      "tags": [
-        {
-          "id": "gaming",
-          "name": "gaming"
-        },
-        {
-          "id": "community",
-          "name": "community"
-        },
-        {
-          "id": "storytelling",
-          "name": "storytelling"
-        }
-      ],
-      "filmType": "documentary",
-      "date": "Nov 15, 2026",
-      "video": "media/league-worlds-2026.mp4",
-      "description": "Three days to become a League of Legends superfan. Worlds 2026.",
-      "medium": "films",
-      "source": "instagram",
-      "url": "https://www.instagram.com/reel/Dfx0SpdRvYd/",
-      "img": "film-Dfx0SpdRvYd",
-      "format": "Documentary · Instagram",
-      "territories": [
-        "play",
-        "art"
-      ]
-    },
-    {
-      "id": "DfZKwiFxGIs",
-      "title": "a study in incompetence",
-      "primary": "art",
-      "tags": [
-        {
-          "id": "identity",
-          "name": "identity"
-        },
-        {
-          "id": "creativity",
-          "name": "creativity"
-        },
-        {
-          "id": "validation",
-          "name": "validation"
-        },
-        {
-          "id": "career",
-          "name": "career"
-        }
-      ],
-      "filmType": "documentary",
-      "date": "Nov 6, 2026",
-      "video": "media/study-in-incompetence.mp4",
-      "description": "A short documentary about being afraid to look stupid at something you’re supposed to be good at, and surprisingly okay with being terrible at something new.",
-      "medium": "films",
-      "source": "instagram",
-      "url": "https://www.instagram.com/p/DfZKwiFxGIs/",
-      "img": "film-DfZKwiFxGIs",
-      "format": "Documentary · Instagram",
-      "territories": [
-        "art",
-        "life",
-        "ambition",
-        "technology"
-      ]
+      "filmType": "short film"
     },
     {
       "id": "Dd8GGe6R0o0",
@@ -540,75 +468,131 @@ window.portfolioData = {
       "filmType": "short film"
     },
     {
-      "id": "DdVqk7UxJYt",
-      "video": "media/wrong-exit.mp4",
-      "title": "Took the wrong exit. Saw more.",
-      "img": "e9bbdd35442e0f09",
-      "description": "A wrong turn, a different way of seeing.",
-      "format": "Cinematic short",
+      "id": "DgOcP4sR4IW",
+      "title": "Exactly, ChatGPT.",
+      "primary": "technology",
+      "tags": [
+        {
+          "id": "ai",
+          "name": "ai"
+        },
+        {
+          "id": "validation",
+          "name": "validation"
+        },
+        {
+          "id": "friendship",
+          "name": "friendship"
+        }
+      ],
+      "filmType": "short film",
+      "date": "Nov 26, 2026",
+      "description": "My friend thought my film was about hating my job. ChatGPT got it right.",
+      "medium": "films",
+      "source": "instagram",
+      "url": "https://www.instagram.com/reel/DgOcP4sR4IW/",
+      "img": "exactly-fall-leaves",
+      "format": "Short film · Instagram",
+      "territories": [
+        "technology",
+        "life",
+        "ambition",
+        "art"
+      ],
+      "video": "media/exactly-chatgpt-sound.mp4"
+    },
+    {
+      "id": "DfZKwiFxGIs",
+      "title": "a study in incompetence",
+      "primary": "art",
+      "tags": [
+        {
+          "id": "identity",
+          "name": "identity"
+        },
+        {
+          "id": "creativity",
+          "name": "creativity"
+        },
+        {
+          "id": "being-a-beginner",
+          "name": "being a beginner vs being expected to be good at something"
+        }
+      ],
+      "filmType": "documentary",
+      "date": "Nov 6, 2026",
+      "video": "media/study-in-incompetence.mp4",
+      "description": "A short documentary about being afraid to look stupid at something you’re supposed to be good at, and surprisingly okay with being terrible at something new.",
+      "medium": "films",
+      "source": "instagram",
+      "url": "https://www.instagram.com/p/DfZKwiFxGIs/",
+      "img": "film-DfZKwiFxGIs",
+      "format": "Documentary · Instagram",
+      "territories": [
+        "art",
+        "life",
+        "ambition",
+        "technology"
+      ]
+    },
+    {
+      "id": "Dgqot2uRaDD",
+      "title": "second naivete",
       "primary": "life",
       "tags": [
         {
-          "id": "presence",
-          "name": "presence"
+          "id": "wonder",
+          "name": "wonder"
         },
         {
-          "id": "noticing",
-          "name": "noticing"
+          "id": "magic",
+          "name": "magic"
         },
         {
-          "id": "everyday life",
-          "name": "everyday life"
+          "id": "loss",
+          "name": "loss"
         }
       ],
+      "filmType": "short film",
+      "date": "Dec 7, 2026",
+      "video": "media/second-naivete.mp4",
+      "description": "About finding room for wonder again as an adult.",
       "medium": "films",
       "source": "instagram",
-      "url": "https://www.instagram.com/reel/DdVqk7UxJYt/",
+      "url": "https://www.instagram.com/reel/Dgqot2uRaDD/",
+      "img": "film-Dgqot2uRaDD",
+      "format": "Short film · Instagram",
       "territories": [
         "life"
-      ],
-      "filmType": "short film"
+      ]
     },
     {
-      "id": "Dc8Dyfmxz2D",
-      "video": "media/it-would-feel-different.mp4",
-      "title": "I thought it would feel different.",
-      "img": "8b0f973374d834e4",
-      "description": "I got the degree. The job. The promotion. A tiny film about what happens when you try to optimize your way into feeling alive.",
-      "format": "Cinematic short",
-      "primary": "ambition",
+      "id": "Dfx0SpdRvYd",
+      "title": "league of legends worlds 2026",
+      "primary": "play",
       "tags": [
         {
-          "id": "optimization",
-          "name": "optimization"
+          "id": "gaming",
+          "name": "gaming"
         },
         {
-          "id": "fulfillment",
-          "name": "fulfillment"
-        },
-        {
-          "id": "career",
-          "name": "career"
-        },
-        {
-          "id": "storytelling",
-          "name": "storytelling"
-        },
-        {
-          "id": "emotion",
-          "name": "emotional resonance"
+          "id": "community",
+          "name": "community"
         }
       ],
+      "filmType": "documentary",
+      "date": "Nov 15, 2026",
+      "video": "media/league-worlds-2026.mp4",
+      "description": "Three days to become a League of Legends superfan. Worlds 2026.",
       "medium": "films",
       "source": "instagram",
-      "url": "https://www.instagram.com/reel/Dc8Dyfmxz2D/",
+      "url": "https://www.instagram.com/reel/Dfx0SpdRvYd/",
+      "img": "film-Dfx0SpdRvYd",
+      "format": "Documentary · Instagram",
       "territories": [
-        "ambition",
-        "technology",
-        "art",
-        "music"
-      ],
-      "filmType": "short film"
+        "play",
+        "art"
+      ]
     },
     {
       "id": "Dds1i49xRSJ",
@@ -1483,6 +1467,36 @@ window.portfolioData = {
       "img": "tt-7624395038927228190"
     },
     {
+      "id": "article-when-everything-becomes-content",
+      "title": "When Everything Becomes Content, What Remains Personal?",
+      "date": "Dec 3, 2026",
+      "path": "when-everything-becomes-content-what",
+      "url": "https://mareomni.substack.com/p/when-everything-becomes-content-what",
+      "description": "Since I started consistently posting content online, I’ve noticed a shift in the way I experience my own life.",
+      "primary": "art",
+      "tags": [
+        {
+          "id": "authenticity",
+          "name": "authenticity"
+        },
+        {
+          "id": "creativity",
+          "name": "creativity"
+        },
+        {
+          "id": "noticing",
+          "name": "noticing"
+        }
+      ],
+      "medium": "writing",
+      "source": "substack",
+      "format": "Essay · Substack",
+      "territories": [
+        "art",
+        "life"
+      ]
+    },
+    {
       "title": "The Difference Between Creating for Attention and Creating for Meaning",
       "subtitle": "I used to want people to recognize me because of my content. Now I want people to recognize my content because of me.",
       "date": "Oct 26, 2026",
@@ -1654,58 +1668,26 @@ window.portfolioData = {
         "life",
         "music"
       ]
-    },
-    {
-      "title": "I'm a software engineer but coding is not my actual talent",
-      "subtitle": "I forced myself to become a software engineer, but the skills that keep opening doors for me are the ones that I naturally had all along.",
-      "date": "May 19, 2026",
-      "path": "im-a-software-engineer-but-coding",
-      "id": "article-5",
-      "primary": "technology",
-      "tags": [
-        {
-          "id": "computer science",
-          "name": "computer science"
-        },
-        {
-          "id": "identity",
-          "name": "identity"
-        },
-        {
-          "id": "creativity",
-          "name": "creativity"
-        },
-        {
-          "id": "career",
-          "name": "career"
-        }
-      ],
-      "medium": "writing",
-      "source": "substack",
-      "format": "Essay · Substack",
-      "url": "https://mareomni.substack.com/p/im-a-software-engineer-but-coding",
-      "description": "I forced myself to become a software engineer, but the skills that keep opening doors for me are the ones that I naturally had all along.",
-      "territories": [
-        "technology",
-        "life",
-        "art"
-      ]
     }
   ],
   "filmIds": [
-    "Dgqot2uRaDD",
-    "DgOcP4sR4IW",
-    "Dfx0SpdRvYd",
-    "DfZKwiFxGIs",
-    "Dd8GGe6R0o0",
-    "DdVqk7UxJYt",
     "Dc8Dyfmxz2D",
+    "DdVqk7UxJYt",
+    "Dd8GGe6R0o0",
+    "DgOcP4sR4IW",
+    "DfZKwiFxGIs",
+    "Dgqot2uRaDD",
+    "Dfx0SpdRvYd",
     "Dds1i49xRSJ"
   ],
   "tvFilmIds": [
-    "Dd8GGe6R0o0",
-    "DdVqk7UxJYt",
     "Dc8Dyfmxz2D",
+    "DdVqk7UxJYt",
+    "Dd8GGe6R0o0",
+    "DgOcP4sR4IW",
+    "DfZKwiFxGIs",
+    "Dgqot2uRaDD",
+    "Dfx0SpdRvYd",
     "Dds1i49xRSJ"
   ]
 };

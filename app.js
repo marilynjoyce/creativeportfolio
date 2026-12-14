@@ -15,7 +15,7 @@ function arrowIcon(direction='out') {
 }
 const sourceNames = {instagram:'Instagram',tiktok:'TikTok',substack:'Substack'};
 const state = {territory:null, topic:null, medium:'all', search:'', limit:12};
-let currentFilm = 2, resumeRoomAfterDialog = false;
+let currentFilm = 0, resumeRoomAfterDialog = false;
 const dialog = $('#film-dialog');
 dialog.setAttribute('aria-labelledby', 'dialog-title');
 
@@ -65,7 +65,7 @@ function renderFilms(type='all'){
   const button=document.createElement('button');button.className='film-card';button.setAttribute('aria-label',`Watch ${film.title}`);
   const cover=document.createElement('div');cover.className='film-cover';cover.append(makeThumbnail(film,'film-poster'));
   const play=document.createElement('span');play.className='play';play.innerHTML='<span aria-hidden="true"><svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m8 5 11 7-11 7Z"/></svg></span>';
-  const number=document.createElement('span');number.className='film-number mono';number.textContent=`${String(i+1).padStart(2,'0')} / ${(film.filmType||'short film').toUpperCase()}`;cover.append(play,number);
+  const number=document.createElement('span');number.className='film-number mono';number.textContent=`${String(films.indexOf(film)+1).padStart(2,'0')} / ${(film.filmType||'short film').toUpperCase()}`;cover.append(play,number);
   const caption=document.createElement('div');caption.className='film-caption';
   const details=document.createElement('div'),title=document.createElement('h3'),tags=document.createElement('p'),arrow=document.createElement('span');
   title.textContent=film.title;tags.className='mono';tags.textContent=film.tags.slice(0,3).map(t=>t.name).join(' / ');arrow.append(arrowIcon());
@@ -98,7 +98,7 @@ $('#tv-open').onclick=$('#tv-watch').onclick=()=>openWork(tvFilms[currentFilm]);
 $('#tv-motion').onclick=()=>{const video=$('#room-video');if(video.paused)video.play().catch(updateTVControl);else video.pause();updateTVControl();};
 $('#room-video').addEventListener('play',updateTVControl);$('#room-video').addEventListener('pause',updateTVControl);
 reducedMotion.addEventListener('change',()=>{if(reducedMotion.matches)$('#room-video').pause();});
-setTV(2);
+setTV(0);
 
 // Reuse the published titles, dates, subtitles, and excerpts without rewriting them.
 works.filter(w=>w.source==='substack').forEach((work,index)=>{
