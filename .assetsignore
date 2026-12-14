@@ -1,0 +1,14 @@
+.git/**
+.github/**
+.openai/**
+node_modules/**
+scripts/**
+**/__pycache__/**
+.wrangler/**
+wrangler.jsonc
+package.json
+package-lock.json
+README.md
+INSTAGRAM-SYNC.md
+CNAME
+media/exactly-chatgpt.mp4
