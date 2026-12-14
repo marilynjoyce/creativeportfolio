@@ -356,80 +356,11 @@ window.portfolioData = {
   ],
   "works": [
     {
-      "id": "Dd8GGe6R0o0",
-      "video": "media/last-thing.mp4",
-      "title": "The last time I fell in love",
-      "img": "1e673685b9bd6444",
-      "description": "About the years I spent focused on computer science, and finding room for other passions.",
-      "format": "Cinematic short",
-      "primary": "life",
-      "tags": [
-        {
-          "id": "identity",
-          "name": "identity"
-        },
-        {
-          "id": "career",
-          "name": "career"
-        },
-        {
-          "id": "change",
-          "name": "change"
-        },
-        {
-          "id": "computer science",
-          "name": "computer science"
-        },
-        {
-          "id": "creativity",
-          "name": "creativity"
-        }
-      ],
-      "medium": "films",
-      "tone": "bittersweet",
-      "source": "instagram",
-      "url": "https://www.instagram.com/reel/Dd8GGe6R0o0/",
-      "territories": [
-        "life",
-        "technology",
-        "art"
-      ]
-    },
-    {
-      "id": "DdVqk7UxJYt",
-      "video": "media/wrong-exit.mp4",
-      "title": "Took the wrong exit. Saw more.",
-      "img": "e9bbdd35442e0f09",
-      "description": "A wrong turn, a different way of seeing.",
-      "format": "Cinematic short",
-      "primary": "life",
-      "tags": [
-        {
-          "id": "presence",
-          "name": "presence"
-        },
-        {
-          "id": "noticing",
-          "name": "noticing"
-        },
-        {
-          "id": "everyday life",
-          "name": "everyday life"
-        }
-      ],
-      "medium": "films",
-      "source": "instagram",
-      "url": "https://www.instagram.com/reel/DdVqk7UxJYt/",
-      "territories": [
-        "life"
-      ]
-    },
-    {
       "id": "Dc8Dyfmxz2D",
       "video": "media/it-would-feel-different.mp4",
       "title": "I thought it would feel different.",
       "img": "8b0f973374d834e4",
-      "description": "I got the degree. The job. The promotion. A tiny film about what happens when you try to optimize your way into feeling alive.",
+      "description": "what happens after you get everything you thought you should want on paper?",
       "format": "Cinematic short",
       "primary": "ambition",
       "tags": [
@@ -462,6 +393,205 @@ window.portfolioData = {
         "technology",
         "art",
         "music"
+      ],
+      "filmType": "short film"
+    },
+    {
+      "id": "DdVqk7UxJYt",
+      "video": "media/wrong-exit.mp4",
+      "title": "subway exits",
+      "img": "e9bbdd35442e0f09",
+      "description": "taking the longer route home leads to unexpected beauty and appreciation for the unoptimized route.",
+      "format": "Cinematic short",
+      "primary": "life",
+      "tags": [
+        {
+          "id": "presence",
+          "name": "presence"
+        },
+        {
+          "id": "noticing",
+          "name": "noticing"
+        },
+        {
+          "id": "everyday life",
+          "name": "everyday life"
+        }
+      ],
+      "medium": "films",
+      "source": "instagram",
+      "url": "https://www.instagram.com/reel/DdVqk7UxJYt/",
+      "territories": [
+        "life"
+      ],
+      "filmType": "short film"
+    },
+    {
+      "id": "Dd8GGe6R0o0",
+      "video": "media/last-thing.mp4",
+      "title": "The last time I fell in love",
+      "img": "1e673685b9bd6444",
+      "description": "I thought the last time I'd fall in love with something would be computer science. Turns out, there were a myriad of things I had yet to fall in love with.",
+      "format": "Cinematic short",
+      "primary": "life",
+      "tags": [
+        {
+          "id": "identity",
+          "name": "identity"
+        },
+        {
+          "id": "career",
+          "name": "career"
+        },
+        {
+          "id": "change",
+          "name": "change"
+        },
+        {
+          "id": "computer science",
+          "name": "computer science"
+        },
+        {
+          "id": "creativity",
+          "name": "creativity"
+        }
+      ],
+      "medium": "films",
+      "tone": "bittersweet",
+      "source": "instagram",
+      "url": "https://www.instagram.com/reel/Dd8GGe6R0o0/",
+      "territories": [
+        "life",
+        "technology",
+        "art"
+      ],
+      "filmType": "short film"
+    },
+    {
+      "id": "DgOcP4sR4IW",
+      "title": "Exactly, ChatGPT.",
+      "primary": "technology",
+      "tags": [
+        {
+          "id": "ai",
+          "name": "ai"
+        },
+        {
+          "id": "validation",
+          "name": "validation"
+        },
+        {
+          "id": "friendship",
+          "name": "friendship"
+        }
+      ],
+      "filmType": "short film",
+      "date": "Nov 26, 2026",
+      "description": "what happens when ai makes us less tolerant to being misunderstood by our own friends?",
+      "medium": "films",
+      "source": "instagram",
+      "url": "https://www.instagram.com/reel/DgOcP4sR4IW/",
+      "img": "exactly-fall-leaves",
+      "format": "Short film · Instagram",
+      "territories": [
+        "technology",
+        "life",
+        "ambition",
+        "art"
+      ],
+      "video": "media/exactly-chatgpt-sound.mp4"
+    },
+    {
+      "id": "DfZKwiFxGIs",
+      "title": "a study in incompetence",
+      "primary": "art",
+      "tags": [
+        {
+          "id": "identity",
+          "name": "identity"
+        },
+        {
+          "id": "creativity",
+          "name": "creativity"
+        },
+        {
+          "id": "being-a-beginner",
+          "name": "being a beginner vs being expected to be good at something"
+        }
+      ],
+      "filmType": "documentary",
+      "date": "Nov 6, 2026",
+      "video": "media/study-in-incompetence.mp4",
+      "description": "a case study in how being a beginner at something you love feels freeing compared to being expected to perform well in a field you have mastered",
+      "medium": "films",
+      "source": "instagram",
+      "url": "https://www.instagram.com/p/DfZKwiFxGIs/",
+      "img": "film-DfZKwiFxGIs",
+      "format": "Documentary · Instagram",
+      "territories": [
+        "art",
+        "life",
+        "ambition",
+        "technology"
+      ]
+    },
+    {
+      "id": "Dgqot2uRaDD",
+      "title": "second naivete",
+      "primary": "life",
+      "tags": [
+        {
+          "id": "wonder",
+          "name": "wonder"
+        },
+        {
+          "id": "magic",
+          "name": "magic"
+        },
+        {
+          "id": "loss",
+          "name": "loss"
+        }
+      ],
+      "filmType": "short film",
+      "date": "Dec 7, 2026",
+      "video": "media/second-naivete.mp4",
+      "description": "re-engaging with wonder and magic in life even after experiencing hardship",
+      "medium": "films",
+      "source": "instagram",
+      "url": "https://www.instagram.com/reel/Dgqot2uRaDD/",
+      "img": "film-Dgqot2uRaDD",
+      "format": "Short film · Instagram",
+      "territories": [
+        "life"
+      ]
+    },
+    {
+      "id": "Dfx0SpdRvYd",
+      "title": "league of legends worlds 2026",
+      "primary": "play",
+      "tags": [
+        {
+          "id": "gaming",
+          "name": "gaming"
+        },
+        {
+          "id": "community",
+          "name": "community"
+        }
+      ],
+      "filmType": "documentary",
+      "date": "Nov 15, 2026",
+      "video": "media/league-worlds-2026.mp4",
+      "description": "the immersive experience of unexpectedly scoring a free ultimate fan experience Worlds ticket and experiencing one of the best days of my life alone.",
+      "medium": "films",
+      "source": "instagram",
+      "url": "https://www.instagram.com/reel/Dfx0SpdRvYd/",
+      "img": "film-Dfx0SpdRvYd",
+      "format": "Documentary · Instagram",
+      "territories": [
+        "play",
+        "art"
       ]
     },
     {
@@ -469,7 +599,7 @@ window.portfolioData = {
       "video": "media/limited-allowance.mp4",
       "title": "Time is a limited allowance.",
       "img": "a2df051ffb085f3e",
-      "description": "An AI-generated song, paired with human moments. Can something made by AI still feel like genuine art?",
+      "description": "if an ai song makes a human emotional, can we really discount its meaning?",
       "format": "Cinematic short",
       "primary": "art",
       "tags": [
@@ -498,7 +628,250 @@ window.portfolioData = {
         "art",
         "technology",
         "music"
-      ]
+      ],
+      "filmType": "short film"
+    },
+    {
+      "id": "Dg6LBwCRAd1",
+      "title": "somebody has to make the magic now",
+      "date": "Dec 13, 2026",
+      "primary": "life",
+      "tags": [
+        {
+          "id": "noticing",
+          "name": "noticing"
+        },
+        {
+          "id": "identity",
+          "name": "identity"
+        },
+        {
+          "id": "community",
+          "name": "community"
+        }
+      ],
+      "territories": [
+        "life",
+        "play"
+      ],
+      "medium": "commentary",
+      "source": "instagram",
+      "url": "https://www.instagram.com/mareomni/reel/Dg6LBwCRAd1/",
+      "img": "ig-Dg6LBwCRAd1",
+      "format": "Talking head · Instagram",
+      "description": "somebody has to make the magic now "
+    },
+    {
+      "id": "DgboV8txGHX",
+      "title": "productive on paper",
+      "date": "Dec 1, 2026",
+      "primary": "ambition",
+      "tags": [
+        {
+          "id": "optimization",
+          "name": "optimization"
+        },
+        {
+          "id": "community",
+          "name": "community"
+        },
+        {
+          "id": "time",
+          "name": "time"
+        }
+      ],
+      "territories": [
+        "ambition",
+        "life"
+      ],
+      "medium": "commentary",
+      "source": "instagram",
+      "url": "https://www.instagram.com/mareomni/reel/DgboV8txGHX/",
+      "img": "ig-DgboV8txGHX",
+      "format": "Talking head · Instagram",
+      "description": "productive on paper\n\ncontext switching feels like progress, until you leave feeling like you talked to no one."
+    },
+    {
+      "id": "DgVvpjAyX-w",
+      "title": "how discord solved adult friendships",
+      "date": "Nov 29, 2026",
+      "primary": "play",
+      "tags": [
+        {
+          "id": "community",
+          "name": "community"
+        },
+        {
+          "id": "gaming",
+          "name": "gaming"
+        },
+        {
+          "id": "tech culture",
+          "name": "tech culture"
+        }
+      ],
+      "territories": [
+        "play",
+        "technology",
+        "life"
+      ],
+      "medium": "commentary",
+      "source": "instagram",
+      "url": "https://www.instagram.com/mareomni/reel/DgVvpjAyX-w/",
+      "img": "ig-DgVvpjAyX-w",
+      "format": "Talking head · Instagram",
+      "description": "how discord solved adult friendships "
+    },
+    {
+      "id": "DgRXwFVRoAA",
+      "title": "who gets the credit in the age of AI?",
+      "date": "Nov 27, 2026",
+      "primary": "technology",
+      "tags": [
+        {
+          "id": "ai",
+          "name": "artificial intelligence"
+        },
+        {
+          "id": "authenticity",
+          "name": "authenticity"
+        },
+        {
+          "id": "creativity",
+          "name": "creativity"
+        }
+      ],
+      "territories": [
+        "technology",
+        "art"
+      ],
+      "medium": "commentary",
+      "source": "instagram",
+      "url": "https://www.instagram.com/mareomni/reel/DgRXwFVRoAA/",
+      "img": "ig-DgRXwFVRoAA",
+      "format": "Talking head · Instagram",
+      "description": "who gets the credit in the age of AI?\n\nthe finished product tells you less and less about the person behind it"
+    },
+    {
+      "id": "DgEyt1xRUiH",
+      "title": "the worst of the best",
+      "date": "Nov 22, 2026",
+      "primary": "ambition",
+      "tags": [
+        {
+          "id": "success",
+          "name": "success"
+        },
+        {
+          "id": "validation",
+          "name": "validation"
+        },
+        {
+          "id": "identity",
+          "name": "identity"
+        }
+      ],
+      "territories": [
+        "ambition",
+        "life"
+      ],
+      "medium": "commentary",
+      "source": "instagram",
+      "url": "https://www.instagram.com/mareomni/reel/DgEyt1xRUiH/",
+      "img": "ig-DgEyt1xRUiH",
+      "format": "Talking head · Instagram",
+      "description": "the worst of the best\n\ni was good enough to compete at everything, but never good enough to win at anything. but being mediocre is lowk goated too 🧌"
+    },
+    {
+      "id": "DgCGFj4RVl7",
+      "title": "the art we never make",
+      "date": "Nov 21, 2026",
+      "primary": "art",
+      "tags": [
+        {
+          "id": "creativity",
+          "name": "creativity"
+        },
+        {
+          "id": "authenticity",
+          "name": "authenticity"
+        },
+        {
+          "id": "storytelling",
+          "name": "storytelling"
+        }
+      ],
+      "territories": [
+        "art",
+        "technology"
+      ],
+      "medium": "commentary",
+      "source": "instagram",
+      "url": "https://www.instagram.com/mareomni/reel/DgCGFj4RVl7/",
+      "img": "ig-DgCGFj4RVl7",
+      "format": "Talking head · Instagram",
+      "description": "the art we never make\n\nlow effort content going viral isn’t the scary part, the scary part is what it convinces creators to stop making.\n\nWildwood took 16 years and I really hope this extreme dedication to human-made art continues in some ways."
+    },
+    {
+      "id": "DftFtwlxGeJ",
+      "title": "does a stable job make it harder to pursue your dreams?",
+      "date": "Nov 13, 2026",
+      "primary": "ambition",
+      "tags": [
+        {
+          "id": "optimization",
+          "name": "optimization"
+        },
+        {
+          "id": "success",
+          "name": "success"
+        },
+        {
+          "id": "identity",
+          "name": "identity"
+        }
+      ],
+      "territories": [
+        "ambition",
+        "technology",
+        "art"
+      ],
+      "medium": "commentary",
+      "source": "instagram",
+      "url": "https://www.instagram.com/mareomni/reel/DftFtwlxGeJ/",
+      "img": "ig-DftFtwlxGeJ",
+      "format": "Talking head · Instagram",
+      "description": "i have a theory that a stable job makes it harder to pursue your dreams.\n\ncompletely hypothetical btw\n\nwould you stay one more year?"
+    },
+    {
+      "id": "DfJSrTDNO1m",
+      "title": "when competence becomes safety",
+      "date": "Oct 30, 2026",
+      "primary": "ambition",
+      "tags": [
+        {
+          "id": "validation",
+          "name": "validation"
+        },
+        {
+          "id": "identity",
+          "name": "identity"
+        },
+        {
+          "id": "computer science",
+          "name": "computer science"
+        }
+      ],
+      "territories": [
+        "ambition",
+        "technology"
+      ],
+      "medium": "commentary",
+      "source": "instagram",
+      "url": "https://www.instagram.com/mareomni/reel/DfJSrTDNO1m/",
+      "img": "ig-DfJSrTDNO1m",
+      "format": "Talking head · Instagram",
+      "description": "when competence becomes safety\n\nnot afraid of failing. just afraid of being seen failing.\nberkeley cs played a role too"
     },
     {
       "id": "Dei67GZxu9_",
@@ -1336,6 +1709,36 @@ window.portfolioData = {
       "img": "tt-7624395038927228190"
     },
     {
+      "id": "article-when-everything-becomes-content",
+      "title": "When Everything Becomes Content, What Remains Personal?",
+      "date": "Dec 3, 2026",
+      "path": "when-everything-becomes-content-what",
+      "url": "https://mareomni.substack.com/p/when-everything-becomes-content-what",
+      "description": "Since I started consistently posting content online, I’ve noticed a shift in the way I experience my own life.",
+      "primary": "art",
+      "tags": [
+        {
+          "id": "authenticity",
+          "name": "authenticity"
+        },
+        {
+          "id": "creativity",
+          "name": "creativity"
+        },
+        {
+          "id": "noticing",
+          "name": "noticing"
+        }
+      ],
+      "medium": "writing",
+      "source": "substack",
+      "format": "Essay · Substack",
+      "territories": [
+        "art",
+        "life"
+      ]
+    },
+    {
       "title": "The Difference Between Creating for Attention and Creating for Meaning",
       "subtitle": "I used to want people to recognize me because of my content. Now I want people to recognize my content because of me.",
       "date": "Oct 26, 2026",
@@ -1507,48 +1910,26 @@ window.portfolioData = {
         "life",
         "music"
       ]
-    },
-    {
-      "title": "I'm a software engineer but coding is not my actual talent",
-      "subtitle": "I forced myself to become a software engineer, but the skills that keep opening doors for me are the ones that I naturally had all along.",
-      "date": "May 19, 2026",
-      "path": "im-a-software-engineer-but-coding",
-      "id": "article-5",
-      "primary": "technology",
-      "tags": [
-        {
-          "id": "computer science",
-          "name": "computer science"
-        },
-        {
-          "id": "identity",
-          "name": "identity"
-        },
-        {
-          "id": "creativity",
-          "name": "creativity"
-        },
-        {
-          "id": "career",
-          "name": "career"
-        }
-      ],
-      "medium": "writing",
-      "source": "substack",
-      "format": "Essay · Substack",
-      "url": "https://mareomni.substack.com/p/im-a-software-engineer-but-coding",
-      "description": "I forced myself to become a software engineer, but the skills that keep opening doors for me are the ones that I naturally had all along.",
-      "territories": [
-        "technology",
-        "life",
-        "art"
-      ]
     }
   ],
   "filmIds": [
-    "Dd8GGe6R0o0",
-    "DdVqk7UxJYt",
     "Dc8Dyfmxz2D",
+    "DdVqk7UxJYt",
+    "Dd8GGe6R0o0",
+    "DgOcP4sR4IW",
+    "DfZKwiFxGIs",
+    "Dgqot2uRaDD",
+    "Dfx0SpdRvYd",
+    "Dds1i49xRSJ"
+  ],
+  "tvFilmIds": [
+    "Dc8Dyfmxz2D",
+    "DdVqk7UxJYt",
+    "Dd8GGe6R0o0",
+    "DgOcP4sR4IW",
+    "DfZKwiFxGIs",
+    "Dgqot2uRaDD",
+    "Dfx0SpdRvYd",
     "Dds1i49xRSJ"
   ]
 };
