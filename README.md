@@ -34,4 +34,4 @@ On phones the illustrated room fills the viewport, with the TV aligned to its ar
 
 ## December film additions
 
-Added second naivete; Exactly, ChatGPT.; league of legends worlds 2026 documentary; and a study in incompetence (documentary), using the owner’s titles and source posts. Three have browser-compatible H.264/AAC copies with sound. Instagram reports no audio for Exactly, ChatGPT., so that entry retains the official Instagram player and original-post link. All four have real footage thumbnails and appear in the selected films, collection, and relevant topic results. The TV retains its original four channels and default film.
+Eight films appear by default, with an all / short films / documentaries picker. League of Legends Worlds 2026 and A Study in Incompetence are the two documentaries; their titles omit redundant format labels. All eight use direct MP4 playback. Exactly, ChatGPT. currently has no audio in the available Instagram source, confirmed on a fresh retry; its original export is needed to restore sound. The TV retains its original four channels and default film.

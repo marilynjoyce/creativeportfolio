@@ -425,11 +425,12 @@ window.portfolioData = {
         "life",
         "ambition",
         "art"
-      ]
+      ],
+      "video": "media/exactly-chatgpt.mp4"
     },
     {
       "id": "Dfx0SpdRvYd",
-      "title": "league of legends worlds 2026 documentary",
+      "title": "league of legends worlds 2026",
       "primary": "play",
       "tags": [
         {
@@ -461,7 +462,7 @@ window.portfolioData = {
     },
     {
       "id": "DfZKwiFxGIs",
-      "title": "a study in incompetence (documentary)",
+      "title": "a study in incompetence",
       "primary": "art",
       "tags": [
         {
@@ -535,7 +536,8 @@ window.portfolioData = {
         "life",
         "technology",
         "art"
-      ]
+      ],
+      "filmType": "short film"
     },
     {
       "id": "DdVqk7UxJYt",
@@ -564,7 +566,8 @@ window.portfolioData = {
       "url": "https://www.instagram.com/reel/DdVqk7UxJYt/",
       "territories": [
         "life"
-      ]
+      ],
+      "filmType": "short film"
     },
     {
       "id": "Dc8Dyfmxz2D",
@@ -604,7 +607,8 @@ window.portfolioData = {
         "technology",
         "art",
         "music"
-      ]
+      ],
+      "filmType": "short film"
     },
     {
       "id": "Dds1i49xRSJ",
@@ -640,7 +644,8 @@ window.portfolioData = {
         "art",
         "technology",
         "music"
-      ]
+      ],
+      "filmType": "short film"
     },
     {
       "id": "Dei67GZxu9_",
