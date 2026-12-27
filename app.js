@@ -13,7 +13,7 @@ function arrowIcon(direction='out') {
   const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('viewBox','0 0 24 24');svg.setAttribute('aria-hidden','true');svg.setAttribute('focusable','false');svg.classList.add('icon-arrow');
   const path=document.createElementNS(svg.namespaceURI,'path');path.setAttribute('d',direction==='down'?'M12 4v16m-7-7 7 7 7-7':'M5 19 19 5M5 5h14v14');svg.append(path);return svg;
 }
-const sourceNames = {instagram:'Instagram',tiktok:'TikTok',substack:'Substack'};
+const sourceNames = {local:'MP4',instagram:'Instagram',tiktok:'TikTok',substack:'Substack'};
 const state = {territory:null, topic:null, medium:'all', search:'', limit:12};
 let resumeRoomAfterDialog = false;
 const dialog = $('#film-dialog');
@@ -42,7 +42,7 @@ function openWork(work) {
   else {player.src=work.source==='tiktok'?`https://www.tiktok.com/player/v1/${work.tiktokId}?autoplay=1`:`https://www.instagram.com/p/${work.id}/embed/`;player.title=work.title;player.allow='autoplay; encrypted-media; fullscreen';player.setAttribute('allowfullscreen','');}
   $('#embed-slot').replaceChildren(player);
   $('#original-link').href=work.url;
-  $('#original-link').replaceChildren(`open original on ${sourceNames[work.source]} `,arrowIcon());
+  $('#original-link').replaceChildren(work.source==='local'?'open film in a new tab ':`open original on ${sourceNames[work.source]} `,arrowIcon());
   $('.embed-note').hidden=!!work.video;
   if(!dialog.open){const room=$('#room-video');resumeRoomAfterDialog=!room.paused;room.pause();dialog.showModal();document.body.style.overflow='hidden';}
 }
@@ -135,7 +135,7 @@ function renderCollection(items){
     const details=document.createElement('span');details.className='work-body';const title=document.createElement('span');title.className='work-title';title.textContent=work.title;
     const tags=document.createElement('span');tags.className='work-tags';tags.textContent=work.tags.map(t=>t.name).join(' · ');details.append(title,tags);main.append(details);
     const meta=document.createElement('span');meta.className='work-medium mono';meta.textContent=work.medium==='films'?(work.filmType==='documentary'?'documentary':'film'):work.medium;
-    const source=document.createElement('a');source.className='work-source';source.href=work.url;source.target='_blank';source.rel='noopener';source.append(sourceNames[work.source]+' ',arrowIcon());source.setAttribute('aria-label',work.title+' on '+sourceNames[work.source]);
+    const source=document.createElement('a');source.className='work-source';source.href=work.url;source.target='_blank';source.rel='noopener';source.append(sourceNames[work.source]+' ',arrowIcon());source.setAttribute('aria-label',work.source==='local'?'Open '+work.title+' as MP4':work.title+' on '+sourceNames[work.source]);
     row.append(main,meta,source);list.append(row);
   }
   if(!items.length){const empty=document.createElement('div');empty.className='empty-work';empty.textContent='nothing here with those filters. try another combination.';list.append(empty);}

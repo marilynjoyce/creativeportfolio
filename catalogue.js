@@ -632,6 +632,66 @@ window.portfolioData = {
       "filmType": "short film"
     },
     {
+      "id": "disenchantment",
+      "video": "media/disenchantment.mp4",
+      "title": "disenchantment",
+      "img": "disenchantment",
+      "description": "the tree is lit. the apartment is quiet. when did christmas start feeling like any other night?",
+      "format": "Cinematic short",
+      "primary": "life",
+      "tags": [
+        {
+          "id": "noticing",
+          "name": "noticing"
+        },
+        {
+          "id": "time",
+          "name": "time"
+        },
+        {
+          "id": "nostalgia",
+          "name": "nostalgia"
+        }
+      ],
+      "medium": "films",
+      "source": "local",
+      "url": "media/disenchantment.mp4",
+      "territories": [
+        "life"
+      ],
+      "filmType": "short film"
+    },
+    {
+      "id": "younger-self",
+      "video": "media/younger-self.mp4",
+      "title": "do you still jump up and down?",
+      "img": "younger-self",
+      "description": "my younger self has a few questions. i have to check the footage to answer one of them.",
+      "format": "Cinematic short",
+      "primary": "life",
+      "tags": [
+        {
+          "id": "identity",
+          "name": "identity"
+        },
+        {
+          "id": "childhood",
+          "name": "childhood"
+        },
+        {
+          "id": "time",
+          "name": "time"
+        }
+      ],
+      "medium": "films",
+      "source": "local",
+      "url": "media/younger-self.mp4",
+      "territories": [
+        "life"
+      ],
+      "filmType": "short film"
+    },
+    {
       "id": "Dg6LBwCRAd1",
       "title": "somebody has to make the magic now",
       "date": "Dec 13, 2026",
@@ -1920,7 +1980,9 @@ window.portfolioData = {
     "DfZKwiFxGIs",
     "Dgqot2uRaDD",
     "Dfx0SpdRvYd",
-    "Dds1i49xRSJ"
+    "Dds1i49xRSJ",
+    "disenchantment",
+    "younger-self"
   ],
   "tvFilmIds": [
     "Dc8Dyfmxz2D",
