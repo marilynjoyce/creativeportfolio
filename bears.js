@@ -1,15 +1,19 @@
 {
   const control = document.getElementById('room-music');
-  const pair = control.querySelector('.pair');
+  const pair = document.querySelector('.room-scene .pair');
   const film = document.getElementById('film-dialog');
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   const music = new Audio(control.dataset.src);
   music.loop = true;
   music.volume = 0.36;
   let frame, resume = false;
-  const cycle = 120 / Number(control.dataset.bpm);
+  // Matching kicks in fly.mp3 at 8.180 and 84.5246 seconds, 152 beats apart.
+  const firstKick = 8.18;
+  const beat = (84.5246 - firstKick) / 152;
   function dance() {
-    const pose = Math.floor((music.currentTime % cycle) / cycle * 15);
+    // The clip sways left and right over two beats. Use the audio clock even after tab suspension.
+    const beats = (music.currentTime - firstKick) / beat;
+    const pose = Math.floor(((beats % 2 + 2) % 2) * 7.5);
     pair.style.backgroundPositionX = (pose * 100 / 14) + '%';
     frame = requestAnimationFrame(dance);
   }
@@ -17,7 +21,7 @@
     cancelAnimationFrame(frame);
     const active = !music.paused && !music.error;
     control.classList.toggle('playing',active);
-    control.setAttribute('aria-label',active ? 'Pause music' : 'Play music');
+    for (const button of [control, pair]) button.setAttribute('aria-label',active ? 'Pause music' : 'Play music');
     if (active && !reduced.matches) dance();
   }
   function play() {
@@ -26,7 +30,7 @@
   function remember(value) {
     try { localStorage.setItem('room-music',value); } catch {}
   }
-  control.addEventListener('click',()=>{
+  for (const button of [control, pair]) button.addEventListener('click',()=>{
     if (music.paused) { remember('on'); play(); }
     else { remember('off'); music.pause(); }
   });
