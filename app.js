@@ -1,11 +1,11 @@
-const {territories, topics, works, filmIds, tvFilmIds = filmIds} = window.portfolioData;
+const {territories, topics, works, filmIds} = window.portfolioData;
 const $ = selector => document.querySelector(selector);
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 const smallScreen = matchMedia('(max-width: 600px)');
 const territoryById = new Map(territories.map(t => [t.id, t]));
 const workById = new Map(works.map(w => [w.id, w]));
 const films = filmIds.map(id => workById.get(id));
-const tvFilms = tvFilmIds.map(id => workById.get(id));
+const featuredFilm = workById.get('Dc8Dyfmxz2D');
 const tagName = id => topics.find(t => t.id === id)?.name || works.flatMap(w => w.tags).find(t => t.id === id)?.name || id;
 const image = work => work.img ? `assets/${work.img}.jpg` : null;
 const mediumIcons = {films:'▸',commentary:'↗',music:'♪',gaming:'✳',projects:'⌘',writing:'≡'};
@@ -15,7 +15,7 @@ function arrowIcon(direction='out') {
 }
 const sourceNames = {instagram:'Instagram',tiktok:'TikTok',substack:'Substack'};
 const state = {territory:null, topic:null, medium:'all', search:'', limit:12};
-let currentFilm = 0, resumeRoomAfterDialog = false;
+let resumeRoomAfterDialog = false;
 const dialog = $('#film-dialog');
 dialog.setAttribute('aria-labelledby', 'dialog-title');
 
@@ -82,24 +82,29 @@ $('#film-filters').addEventListener('click',event=>{
 });
 renderFilms();
 
-// Keep the room scene and its four TV channels.
-function updateTVControl(){ $('#tv-motion').textContent=$('#room-video').paused?'play video':'pause video'; }
-function setTV(index){
-  currentFilm=index;const film=tvFilms[index],video=$('#room-video');
-  $('#tv-poster').src=image(film);$('#tv-poster').alt=film.title+' on the TV';$('#tv-title').textContent=film.title.toLowerCase();$('#tv-open').setAttribute('aria-label','Watch '+film.title);
-  document.querySelectorAll('.channel').forEach((button,i)=>{button.classList.toggle('active',i===index);button.setAttribute('aria-pressed',String(i===index));});
-  video.src=film.video;video.poster=image(film);video.hidden=false;video.style.objectFit='contain';$('#tv-poster').hidden=true;$('.tv-play').hidden=true;$('#tv-motion').hidden=false;
-  if(!reducedMotion.matches)video.play().catch(updateTVControl);else video.pause();updateTVControl();
+// Loop the featured short independently of the catalogue order.
+const roomVideo = $('#room-video');
+const motionButton = $('#tv-motion');
+function updateTVControl(){
+  motionButton.textContent = "";
+  motionButton.setAttribute('aria-label', roomVideo.paused ? 'Play TV' : 'Pause TV');
 }
-tvFilms.forEach((film,i)=>{
-  const button=document.createElement('button');button.className='channel';button.setAttribute('aria-label','Show '+film.title+' on the TV');
-  const n=document.createElement('span'),title=document.createElement('span');n.className='mono';n.textContent='0'+(i+1);title.textContent=film.title;button.append(n,title);button.onclick=()=>setTV(i);$('#film-channels').append(button);
-});
-$('#tv-open').onclick=$('#tv-watch').onclick=()=>openWork(tvFilms[currentFilm]);
-$('#tv-motion').onclick=()=>{const video=$('#room-video');if(video.paused)video.play().catch(updateTVControl);else video.pause();updateTVControl();};
-$('#room-video').addEventListener('play',updateTVControl);$('#room-video').addEventListener('pause',updateTVControl);
-reducedMotion.addEventListener('change',()=>{if(reducedMotion.matches)$('#room-video').pause();});
-setTV(0);
+$('#tv-open').onclick = $('#tv-watch').onclick = () => openWork(featuredFilm);
+motionButton.onclick = () => {
+  if(roomVideo.paused) roomVideo.play().catch(updateTVControl);
+  else roomVideo.pause();
+};
+roomVideo.addEventListener('play', updateTVControl);
+roomVideo.addEventListener('pause', updateTVControl);
+reducedMotion.addEventListener('change', () => { if(reducedMotion.matches) roomVideo.pause(); });
+roomVideo.autoplay = !reducedMotion.matches;
+roomVideo.poster = image(featuredFilm);
+roomVideo.src = featuredFilm.video;
+roomVideo.style.objectFit = 'contain';
+roomVideo.hidden = motionButton.hidden = false;
+$('#tv-poster').hidden = $('.tv-play').hidden = true;
+updateTVControl();
+if(roomVideo.autoplay) roomVideo.play().catch(updateTVControl);
 
 // Reuse the published titles, dates, subtitles, and excerpts without rewriting them.
 works.filter(w=>w.source==='substack').forEach((work,index)=>{
@@ -192,3 +197,12 @@ $('#network-center').onclick=clearAll;$('#reset-map').onclick=()=>{state.topic=n
 $('#surprise-me').onclick=()=>{const pool=filteredWorks();if(pool.length)openWork(pool[Math.floor(Math.random()*pool.length)]);};
 smallScreen.addEventListener('change',positionNetwork);
 positionNetwork();refresh();
+
+const socialNav = document.querySelector('.receiver');
+const desktopLayout = matchMedia('(min-width: 901px)');
+function positionSocialNav() {
+  if (desktopLayout.matches) document.querySelector('.room-intro').append(socialNav);
+  else document.querySelector('#tv-motion').before(socialNav);
+}
+desktopLayout.addEventListener('change', positionSocialNav);
+positionSocialNav();
