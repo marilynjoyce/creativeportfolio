@@ -1,8 +1,3 @@
-.receiver .listener { --x:59%; --y:57%; --w:12%; --h:24%; color:#ffeed8 }
-.listener img { position:absolute; width:75%; bottom:0; left:15%; filter:brightness(.84) drop-shadow(0 3px 6px #76ecff38) }
-.listener::before { content:""; position:absolute; bottom:-6%; width:100%; height:20%; background:radial-gradient(ellipse,#79e6ff4a,transparent 66%) }
-.listener svg { position:absolute; width:56%; left:2%; top:0; transform:rotate(-4deg); filter:drop-shadow(0 1px 3px #130b19) }
-.listener .pointer { width:16%; top:14%; left:17% }
 #podcast { display:grid; grid-template-columns:minmax(220px,34%) 1fr; gap:8%; align-items:center; background:radial-gradient(ellipse at 16% 65%,#49303975,transparent 54%),#1c1c2a; border-top:1px solid var(--line) }
 #podcast .cover { width:100%; height:auto; box-shadow:0 15px 40px #09061055 }
 #podcast .eyebrow,.episode span { color:var(--accent) }
@@ -23,10 +18,6 @@
 .dial:after { content:""; display:block; height:13px; background:linear-gradient(90deg,transparent 64%,#ff8956 64% 65%,transparent 65%),repeating-linear-gradient(90deg,#ffce9770 0 1px,transparent 1px 8px) left bottom/100% 7px no-repeat }
 .show-jump { color:#edbd9e; border-top:1px solid var(--line); margin-top:8px; width:100%; font-size:13px }
 @media(max-width:740px) {
-  .receiver .listener { --x:39%; --y:57.3%; --w:22%; --h:12%; color:#b8efff }
-  .listener img { width:85%; left:7%; bottom:24% }
-  .listener svg { width:75%; top:78%; left:12%; transform:none }
-  .listener .pointer,.listener::before { display:none }
   #podcast { grid-template-columns:1fr; gap:30px }
   #podcast .cover { width:67%; max-width:265px }
   #podcast .eyebrow { margin-bottom:14px }
@@ -36,4 +27,33 @@
   .destinations a { font-size:14px }
   .destinations span { width:68px; font-size:9px }
   header nav[aria-label="Main navigation"] a[href="#atlas"] { display:none }
+}
+
+/* The seated figure overlaps the front rim of the pot beside the TV. */
+.receiver .listener {
+  --x:54%; --y:34.6%; --w:14.6%; --h:14%;
+  color:#ffeed8;
+}
+.listener img {
+  position:absolute; bottom:0; left:48%; width:54%;
+  filter:brightness(.84) drop-shadow(0 2px 2px #131223aa);
+}
+.listener::before {
+  content:""; position:absolute; bottom:-1%; left:54%; width:41%; height:11%;
+  background:radial-gradient(ellipse,#101122eb 16%,#64dffa63 45%,transparent 72%);
+}
+.listener svg {
+  position:absolute; width:45%; left:0; top:2%; transform:rotate(-4deg);
+  filter:drop-shadow(0 1px 3px #130b19);
+}
+.listener .pointer { width:14%; top:28%; left:37% }
+@media(max-width:740px) {
+  .receiver .listener {
+    --x:5%; --y:39.5%; --w:24%; --h:13%;
+    color:#cff5ff;
+  }
+  .listener img { width:84%; left:8%; bottom:22% }
+  .listener::before { left:18%; width:64%; bottom:21%; height:9% }
+  .listener svg { width:72%; top:80%; left:14%; transform:none }
+  .listener .pointer { display:none }
 }
