@@ -85,26 +85,81 @@ renderFilms();
 // Loop the featured short independently of the catalogue order.
 const roomVideo = $('#room-video');
 const motionButton = $('#tv-motion');
-function updateTVControl(){
-  motionButton.textContent = "";
-  motionButton.setAttribute('aria-label', roomVideo.paused ? 'Play TV' : 'Pause TV');
+const tvPoster = $('#tv-poster');
+let tvStarted = false;
+let tvPlaying = false;
+function updateTVControl() {
+  motionButton.textContent = '';
+  motionButton.setAttribute('aria-label', tvPlaying ? 'Pause TV' : 'Play TV');
+}
+function showFrame() {
+  if (roomVideo.error || roomVideo.paused || roomVideo.readyState < 2) return;
+  tvStarted = tvPlaying = true;
+  tvPoster.hidden = true;
+  updateTVControl();
+}
+function playTV() {
+  if (roomVideo.error) roomVideo.load();
+  roomVideo.play().catch(updateTVControl);
 }
 $('#tv-open').onclick = $('#tv-watch').onclick = () => openWork(featuredFilm);
 motionButton.onclick = () => {
-  if(roomVideo.paused) roomVideo.play().catch(updateTVControl);
+  if (!tvPlaying) playTV();
   else roomVideo.pause();
 };
-roomVideo.addEventListener('play', updateTVControl);
-roomVideo.addEventListener('pause', updateTVControl);
+roomVideo.addEventListener('playing', () => {
+  if (roomVideo.requestVideoFrameCallback) roomVideo.requestVideoFrameCallback(showFrame);
+  else showFrame();
+});
+// WebKit may advance playback without firing a frame callback behind an overlay.
+roomVideo.addEventListener('timeupdate', () => {
+  if (!tvPlaying && roomVideo.currentTime > 0 && roomVideo.videoWidth) showFrame();
+});
+roomVideo.addEventListener('pause', () => { tvPlaying = false; updateTVControl(); });
+let retryingTV = false;
+roomVideo.addEventListener('error', async () => {
+  tvPoster.hidden = false;
+  tvPlaying = false;
+  updateTVControl();
+  // Some hosts answer byte ranges with 200. Retry from the complete file so WebKit can seek locally.
+  if (retryingTV || roomVideo.src.startsWith('data:') || reducedMotion.matches) return;
+  retryingTV = true;
+  try {
+    const response = await fetch(featuredFilm.video);
+    if (!response.ok) return;
+    const video = await response.blob();
+    if (!roomVideo.error) return;
+    roomVideo.src = await new Promise((resolve, reject) => {
+      const reader = new FileReader();
+      reader.onload = () => resolve(reader.result);
+      reader.onerror = reject;
+      reader.readAsDataURL(video);
+    });
+    if (!dialog.open && !reducedMotion.matches) playTV();
+  } catch {
+    // Keep the still visible and allow a manual retry.
+  } finally {
+    retryingTV = false;
+  }
+});
 reducedMotion.addEventListener('change', () => { if(reducedMotion.matches) roomVideo.pause(); });
+roomVideo.muted = roomVideo.playsInline = true;
 roomVideo.autoplay = !reducedMotion.matches;
 roomVideo.poster = image(featuredFilm);
-roomVideo.src = featuredFilm.video;
 roomVideo.style.objectFit = 'contain';
+tvPoster.style.cssText = 'position:absolute;inset:0;z-index:1;pointer-events:none';
 roomVideo.hidden = motionButton.hidden = false;
-$('#tv-poster').hidden = $('.tv-play').hidden = true;
+$('.tv-play').hidden = true;
+roomVideo.src = featuredFilm.video;
 updateTVControl();
-if(roomVideo.autoplay) roomVideo.play().catch(updateTVControl);
+if (roomVideo.autoplay) playTV();
+function retryTV(event) {
+  if (tvStarted || reducedMotion.matches || dialog.open || !roomVideo.paused ||
+      event.target.closest('#tv-motion,#tv-open,#tv-watch,.film-card,#film-dialog')) return;
+  playTV();
+}
+document.addEventListener('pointerup', retryTV, {passive:true});
+document.addEventListener('click', retryTV);
 
 // Reuse the published titles, dates, subtitles, and excerpts without rewriting them.
 works.filter(w=>w.source==='substack').forEach((work,index)=>{
