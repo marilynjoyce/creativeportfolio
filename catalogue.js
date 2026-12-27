@@ -632,41 +632,11 @@ window.portfolioData = {
       "filmType": "short film"
     },
     {
-      "id": "disenchantment",
-      "video": "media/disenchantment.mp4",
-      "title": "disenchantment",
-      "img": "disenchantment",
-      "description": "the tree is lit. the apartment is quiet. when did christmas start feeling like any other night?",
-      "format": "Cinematic short",
-      "primary": "life",
-      "tags": [
-        {
-          "id": "noticing",
-          "name": "noticing"
-        },
-        {
-          "id": "time",
-          "name": "time"
-        },
-        {
-          "id": "nostalgia",
-          "name": "nostalgia"
-        }
-      ],
-      "medium": "films",
-      "source": "local",
-      "url": "media/disenchantment.mp4",
-      "territories": [
-        "life"
-      ],
-      "filmType": "short film"
-    },
-    {
       "id": "younger-self",
       "video": "media/younger-self.mp4",
-      "title": "do you still jump up and down?",
+      "title": "a convo with my younger self",
       "img": "younger-self",
-      "description": "my younger self has a few questions. i have to check the footage to answer one of them.",
+      "description": "I thought I knew all the answers until she asked the last question.",
       "format": "Cinematic short",
       "primary": "life",
       "tags": [
@@ -1981,7 +1951,6 @@ window.portfolioData = {
     "Dgqot2uRaDD",
     "Dfx0SpdRvYd",
     "Dds1i49xRSJ",
-    "disenchantment",
     "younger-self"
   ],
   "tvFilmIds": [
