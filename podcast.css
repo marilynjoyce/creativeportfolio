@@ -57,3 +57,4 @@
   .listener svg { width:72%; top:80%; left:14%; transform:none }
   .listener .pointer { display:none }
 }
+.pod-arrow { width:.98em; height:.98em; flex:none; margin-left:.32em; opacity:.94 }
