@@ -197,12 +197,3 @@ $('#network-center').onclick=clearAll;$('#reset-map').onclick=()=>{state.topic=n
 $('#surprise-me').onclick=()=>{const pool=filteredWorks();if(pool.length)openWork(pool[Math.floor(Math.random()*pool.length)]);};
 smallScreen.addEventListener('change',positionNetwork);
 positionNetwork();refresh();
-
-const socialNav = document.querySelector('.receiver');
-const desktopLayout = matchMedia('(min-width: 901px)');
-function positionSocialNav() {
-  if (desktopLayout.matches) document.querySelector('.room-intro').append(socialNav);
-  else document.querySelector('#tv-motion').before(socialNav);
-}
-desktopLayout.addEventListener('change', positionSocialNav);
-positionSocialNav();
