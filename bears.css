@@ -1,0 +1,28 @@
+#room-music {
+  position:fixed; z-index:9; right:max(14px,env(safe-area-inset-right));
+  bottom:max(14px,env(safe-area-inset-bottom)); width:44px; height:44px;
+  border:0; padding:0; background:none; border-radius:30px; color:#241927;
+  filter:drop-shadow(0 2px 4px #120d1e77); cursor:pointer;
+}
+#room-music:focus-visible { outline:2px solid #ffce97; outline-offset:3px }
+.room-scene .pair {
+  position:absolute; z-index:2; left:74%; bottom:67.1%; width:10.5%; aspect-ratio:3/2;
+  border:0; padding:0; cursor:pointer; filter:drop-shadow(0 2px 2px #120d1ebb);
+  background:url(assets/bears.webp) 0 0 / 1500% 100% no-repeat;
+}
+#room-music .record {
+  position:absolute; right:0; bottom:0; width:44px; height:44px;
+  background:radial-gradient(circle,#ffdbb4 0 43%,transparent 45%),
+    repeating-radial-gradient(circle,#211b29 0 2px,#413846 2px 3px);
+  border:1px solid #ffdfc980; border-radius:50%; display:grid; place-items:center;
+}
+#room-music .record::after { content:""; border:6px solid transparent; border-left:9px solid; border-right:0; margin-left:3px }
+#room-music.playing .record::after { margin:0; width:4px; height:10px; border:0; border-inline:3px solid; box-sizing:content-box }
+#room-music:hover .record { box-shadow:0 0 12px #ffc58e80 }
+@media(max-width:740px) {
+  .room-scene .pair { left:56%; bottom:69.1%; width:26% }
+}
+@media(max-width:600px) {
+  #room-music { right:8px; bottom:max(8px,env(safe-area-inset-bottom)) }
+  footer { padding-bottom:80px }
+}
