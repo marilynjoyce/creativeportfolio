@@ -117,11 +117,46 @@ footer{--side:0% 83%}
 #podcast .destinations span {color:#fbe3dc}
 
 /* Match the light across each boundary, keeping controls above the fades. */
-:root {--fade:clamp(125px,21svh,245px);--floor:#23131f;--radio:#1a111e;--rain:#361f32}
-.bedroom-hero {position:relative}
-.bedroom-hero::after {content:"";position:absolute;inset:auto 0 0;pointer-events:none;
- height:min(22%,var(--fade));background:linear-gradient(transparent,#23131f55 50%,var(--floor))}
-#films .backdrop::after {background:linear-gradient(var(--floor),transparent var(--fade),transparent calc(100% - var(--fade)),var(--radio))}
+:root {--fade:clamp(125px,21svh,245px);--radio:#1a111e;--rain:#361f32}
 .desk > .backdrop::after {background:linear-gradient(transparent calc(100% - var(--fade)),var(--rain))}
 #podcast .backdrop::after {background:linear-gradient(var(--radio),transparent min(30%,var(--fade)),transparent 47%,#21131e80 78%,transparent)}
 #atlas .backdrop::after {background:linear-gradient(var(--rain),transparent var(--fade),transparent calc(100% - 110px),#100e19)}
+
+/* The reflection straddles the floor and the opening sky. */
+.bedroom-hero {position:relative;background:#241422;padding-bottom:13vw}
+@media(min-width:741px){.room-scroll{bottom:12%;text-shadow:0 1px 4px #120b1a}}
+.bedroom-hero::after {content:"";position:absolute;inset:auto 0 0;pointer-events:none;height:19vw;background:linear-gradient(transparent,#241422 35%)}
+.reflection {
+ position:absolute;left:0;right:0;top:calc(100% - 19vw);height:calc(19vw + min(9vw,94px));
+ z-index:1;pointer-events:none;
+ background:url(media/reflection-wide.webp) center/100% 100% no-repeat;
+ mask-image:linear-gradient(transparent,#000 19%,#000 68%,transparent);
+}
+.reflection i {
+ position:absolute;left:49%;top:20%;width:6%;aspect-ratio:9;
+ border-radius:50%;border:1px solid #e6e7b8;opacity:0;
+ animation:rain-ring 4.6s ease-out infinite;
+}
+.reflection i:first-child {left:19%;top:23%;animation-delay:-1.5s}
+.reflection i:last-child {left:81%;top:18%;animation-delay:-3s}
+@keyframes rain-ring {
+ 0% {transform:translate(-50%,-50%) scale(.12);opacity:0}
+ 10% {opacity:.42}
+ 65%,100% {transform:translate(-50%,-50%) scale(1.55);opacity:0}
+}
+@media(prefers-reduced-motion:reduce){.reflection i {animation:none}}
+#films .backdrop::after {background:linear-gradient(#241422,transparent min(9vw,94px),transparent calc(100% - var(--fade)),var(--radio))}
+@media(max-width:740px){
+ .bedroom-hero {padding-bottom:0}
+ .bedroom-hero::after {height:26vw;background:linear-gradient(transparent,#372031 68%)}
+ .reflection {
+  top:170vw;height:calc(30vw + min(17.06vw,70px));
+  background-image:url(media/reflection.webp);
+  mask-image:linear-gradient(transparent,#000 14%,#000 75%,transparent);
+ }
+ .reflection i {left:48.3%;top:28%;width:20%;border-color:#bce5fd}
+ .reflection i:first-child {left:18.5%;top:20%;width:16%;border-color:#dcfda8}
+ .reflection i:last-child {left:78%;top:19%;width:14%;border-color:#dcfda8}
+ #films .backdrop::after {background:linear-gradient(#372031,#392036) top/100% 20vw no-repeat,linear-gradient(transparent calc(100% - var(--fade)),var(--radio));
+  mask-image:linear-gradient(black 7vw, transparent 20vw, transparent 21vw, black 22vw)}
+}
