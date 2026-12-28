@@ -13,9 +13,7 @@
 #podcast {--scene:url(media/podcast-night.webp);--veil:linear-gradient(90deg,#120d1722,#100c16a6 43%,#0b0915bb 68%,#130c1a29);border:0}
 #podcast .cover {box-shadow:0 16px 46px #000a}
 #podcast .show-description,.destinations span {color:#dfd9dc}
-#writing {--scene:url(media/writing-night.webp);--veil:linear-gradient(105deg,#27151c55,#24172226 55%,#1d101c66)}
 #writing .section-heading {text-shadow:0 2px 8px #1c0e10}
-#writing .writing-subtitle,#writing .text-link {color:#f4dfd3}
 #writing .article {box-shadow:0 4px 12px #11071352,0 18px 28px #10071544}
 .brain-layout {box-shadow:0 10px 60px #080617a6}
 #transmissions .work-row {text-shadow:0 1px 4px #09050c}
@@ -25,7 +23,6 @@
 @media(max-width:740px){
  #films {--position:77% center;--veil:linear-gradient(#0c09168a,#130c19c4)}
  #podcast {--position:24% center;--veil:linear-gradient(#1e101f55,#0d0813cc 50%,#0e0917d6)}
- #writing {--position:12% center;--veil:linear-gradient(#26132277,#1e0c1a33)}
  #about {--position:77% center;--veil:linear-gradient(#0c0714aa,#120b17ce)}
  #atlas {--position:67% center}
  .backdrop::after {background:linear-gradient(#100e19,transparent 75px,transparent calc(100% - 70px),#100e19)}
@@ -36,7 +33,6 @@
 #transmissions .work-tags {color:#d9d2dc}
 #transmissions .search-work input::placeholder {color:#c2bbc9}
 @media(max-width:740px){
- #writing {--veil:linear-gradient(#200f19aa,#1e0c1a2b 54%)}
  #podcast {--position:16% center}
 }
 
@@ -101,3 +97,31 @@ footer{--side:0% 83%}
  #films .section-intro{max-width:55%;margin-top:16px}
  #films .film-toolbar{max-width:62%}
 }
+
+/* A single tabletop behind both the radio and the notes. */
+.desk {
+ position:relative; isolation:isolate; background:#28171e;
+ overflow:clip;
+}
+.desk > .backdrop::before {
+ background:linear-gradient(110deg,#27121b52,#2a131f36 55%,#170f2045),
+ url(media/writing-night.webp) 48% 55% / max(170%,205lvh) auto no-repeat;
+}
+#writing,#podcast {background:transparent}
+#podcast .backdrop::before {
+ mask-image:linear-gradient(to bottom,black 64%,transparent 98%);
+}
+#writing .section-heading,#podcast .episode,#podcast .destinations {text-shadow:0 1px 7px #190e17}
+#writing .writing-subtitle,#writing .text-link {color:#fff3ec}
+#podcast .destinations a {color:#fff3ec}
+#podcast .destinations span {color:#fbe3dc}
+
+/* Match the light across each boundary, keeping controls above the fades. */
+:root {--fade:clamp(125px,21svh,245px);--floor:#23131f;--radio:#1a111e;--rain:#361f32}
+.bedroom-hero {position:relative}
+.bedroom-hero::after {content:"";position:absolute;inset:auto 0 0;pointer-events:none;
+ height:min(22%,var(--fade));background:linear-gradient(transparent,#23131f55 50%,var(--floor))}
+#films .backdrop::after {background:linear-gradient(var(--floor),transparent var(--fade),transparent calc(100% - var(--fade)),var(--radio))}
+.desk > .backdrop::after {background:linear-gradient(transparent calc(100% - var(--fade)),var(--rain))}
+#podcast .backdrop::after {background:linear-gradient(var(--radio),transparent min(30%,var(--fade)),transparent 47%,#21131e80 78%,transparent)}
+#atlas .backdrop::after {background:linear-gradient(var(--rain),transparent var(--fade),transparent calc(100% - 110px),#100e19)}

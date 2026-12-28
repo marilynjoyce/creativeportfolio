@@ -662,6 +662,186 @@ window.portfolioData = {
       "filmType": "short film"
     },
     {
+      "id": "disenchantment",
+      "video": "media/disenchantment.mp4",
+      "title": "disenchantment",
+      "img": "disenchantment",
+      "description": "at eleven, i was embarrassed to be the last one who believed in santa. when did believing in less start to feel like growing up?",
+      "format": "Cinematic short",
+      "primary": "life",
+      "tags": [
+        {
+          "id": "time",
+          "name": "time"
+        },
+        {
+          "id": "noticing",
+          "name": "noticing"
+        },
+        {
+          "id": "identity",
+          "name": "identity"
+        }
+      ],
+      "medium": "films",
+      "source": "local",
+      "url": "media/disenchantment.mp4",
+      "territories": [
+        "life"
+      ],
+      "filmType": "short film"
+    },
+    {
+      "id": "DhZOy4vxCuC",
+      "title": "i thought the gifted kids would change the world",
+      "date": "Dec 25, 2026",
+      "primary": "ambition",
+      "tags": [
+        {
+          "id": "success",
+          "name": "success"
+        },
+        {
+          "id": "tech culture",
+          "name": "tech culture"
+        },
+        {
+          "id": "identity",
+          "name": "identity"
+        }
+      ],
+      "territories": [
+        "ambition",
+        "technology"
+      ],
+      "medium": "commentary",
+      "source": "instagram",
+      "url": "https://www.instagram.com/mareomni/reel/DhZOy4vxCuC/",
+      "img": "ig-DhZOy4vxCuC",
+      "format": "Talking head · Instagram",
+      "description": "I think I confused intelligence with idealism."
+    },
+    {
+      "id": "DhQbvhVBptI",
+      "title": "what impresses me about engineers now",
+      "date": "Dec 22, 2026",
+      "primary": "technology",
+      "tags": [
+        {
+          "id": "ai",
+          "name": "artificial intelligence"
+        },
+        {
+          "id": "tech culture",
+          "name": "tech culture"
+        },
+        {
+          "id": "creativity",
+          "name": "creativity"
+        }
+      ],
+      "territories": [
+        "technology",
+        "art"
+      ],
+      "medium": "commentary",
+      "source": "instagram",
+      "url": "https://www.instagram.com/mareomni/reel/DhQbvhVBptI/",
+      "img": "ig-DhQbvhVBptI",
+      "format": "Talking head · Instagram",
+      "description": "when anyone can produce impressive work, what matters is knowing what’s worth making."
+    },
+    {
+      "id": "DhO89DnRjc5",
+      "title": "in new york, proud lasts about a day",
+      "date": "Dec 21, 2026",
+      "primary": "ambition",
+      "tags": [
+        {
+          "id": "success",
+          "name": "success"
+        },
+        {
+          "id": "validation",
+          "name": "validation"
+        },
+        {
+          "id": "identity",
+          "name": "identity"
+        }
+      ],
+      "territories": [
+        "ambition",
+        "life"
+      ],
+      "medium": "commentary",
+      "source": "instagram",
+      "url": "https://www.instagram.com/mareomni/reel/DhO89DnRjc5/",
+      "img": "ig-DhO89DnRjc5",
+      "format": "Talking head · Instagram",
+      "description": "on moving from small-town illinois to new york and how quickly a win starts to feel ordinary."
+    },
+    {
+      "id": "DhMkfyaBPvX",
+      "title": "nyc makes success feel like mediocrity",
+      "date": "Dec 20, 2026",
+      "primary": "ambition",
+      "tags": [
+        {
+          "id": "success",
+          "name": "success"
+        },
+        {
+          "id": "optimization",
+          "name": "optimization"
+        },
+        {
+          "id": "validation",
+          "name": "validation"
+        }
+      ],
+      "territories": [
+        "ambition",
+        "life"
+      ],
+      "medium": "commentary",
+      "source": "instagram",
+      "url": "https://www.instagram.com/mareomni/reel/DhMkfyaBPvX/",
+      "img": "ig-DhMkfyaBPvX",
+      "format": "Talking head · Instagram",
+      "description": "am i ambitious or just getting really good at being dissatisfied?"
+    },
+    {
+      "id": "DhKY9bax7gU",
+      "title": "the fallacy of being understood",
+      "date": "Dec 19, 2026",
+      "primary": "life",
+      "tags": [
+        {
+          "id": "community",
+          "name": "community"
+        },
+        {
+          "id": "emotion",
+          "name": "emotional resonance"
+        },
+        {
+          "id": "authenticity",
+          "name": "authenticity"
+        }
+      ],
+      "territories": [
+        "life",
+        "play"
+      ],
+      "medium": "commentary",
+      "source": "instagram",
+      "url": "https://www.instagram.com/mareomni/reel/DhKY9bax7gU/",
+      "img": "ig-DhKY9bax7gU",
+      "format": "Talking head · Instagram",
+      "description": "do you have to understand someone completely to feel close to them?"
+    },
+    {
       "id": "Dg6LBwCRAd1",
       "title": "somebody has to make the magic now",
       "date": "Dec 13, 2026",
@@ -1951,7 +2131,8 @@ window.portfolioData = {
     "Dgqot2uRaDD",
     "Dfx0SpdRvYd",
     "Dds1i49xRSJ",
-    "younger-self"
+    "younger-self",
+    "disenchantment"
   ],
   "tvFilmIds": [
     "Dc8Dyfmxz2D",
