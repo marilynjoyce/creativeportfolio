@@ -170,3 +170,55 @@ footer{--side:0% 83%}
  #films .section-heading {min-height:calc(80vw - 165px)}
  .room-scroll {bottom:17%}
 }
+
+/* Filmography, archive, map and contact options */
+#film-grid .group{grid-column:1/-1;display:flex;gap:16px;align-items:center;color:#ffe4cd;font-size:13px;font-weight:400;letter-spacing:.04em;margin:0 0 -14px}
+.group:after{content:'';flex:1;height:1px;background:linear-gradient(90deg,#ffdbcb70,transparent)}
+.runtime{position:absolute;bottom:17px;right:18px;font-size:11px;color:#fff3df;z-index:2;text-shadow:0 1px 5px #100413}
+#writing>.text-link,#atlas>.text-link{display:flex;width:fit-content;margin:36px auto 0;color:#ffebd6}
+#atlas .constellation-network{min-height:530px}
+#atlas .section-heading{margin-bottom:5vw}
+#atlas .topic-panel{padding:22px}
+#atlas #map-picks{margin:4px 0 0}
+#map-count,.network-note{display:none}
+#atlas .map-pick{padding:10px 0}
+#atlas .map-pick:last-child{border:0}
+#about .about-main{display:block}
+#about .about-main>div{margin-left:auto;max-width:590px}
+#about .about-main p:first-child{font:400 clamp(24px,3vw,40px)/1.22 'Space Grotesk';letter-spacing:-.04em;color:#fff0e5}
+.footer-top p{font-size:clamp(18px,2.6vw,32px);letter-spacing:-.03em;max-width:28ch;line-height:1.3}
+.footer-bottom a[href="#transmissions"]{text-transform:uppercase}
+body:has(#archive[open]){overflow:hidden!important}
+#archive{width:min(100%,1080px);max-width:100%;height:94dvh;max-height:100dvh;padding:0;background:#1c1122;color:#fff1e5;overscroll-behavior:contain;border-radius:15px;margin:auto}
+#archive::backdrop{background:#0a0415aa;backdrop-filter:blur(8px)}
+#archive form{position:sticky;top:14px;height:0;z-index:5;display:flex;justify-content:end;padding-right:14px}
+#archive form button{width:42px;height:42px;border-radius:50%;font:24px/1 'DM Sans';color:#fff1db;background:#311f34;border:1px solid #edd7cc55}
+#archive #transmissions{padding:48px 6%;min-height:100%;color:#fff1df}
+#transmissions .section-heading{margin-bottom:25px}
+#transmissions .backdrop:before{background-size:auto,cover}
+@media(max-width:600px){
+#atlas .constellation-network{min-height:586px}
+#atlas .topic-node{min-width:0;max-width:24%}
+#atlas .territory-node{max-width:46%;min-width:0;width:46%}
+#atlas .network-center{top:31%!important}
+#atlas .section-heading{margin-bottom:25px}
+#archive{height:100dvh;border:none;border-radius:0}
+.footer-bottom{gap:19px 13px;flex-wrap:wrap}
+.footer-bottom .wordmark{width:100%}
+.footer-bottom a[href="#transmissions"]{flex-basis:60%}
+}
+#reset-map{color:#ffe4da}
+#atlas .graph-node:not(.is-related){opacity:.58}
+#archive #transmissions .work-title{color:#fff4de}
+#archive #transmissions .work-medium{color:#eadedb}
+
+#contact-options{width:min(365px,92vw);padding:26px;color:#fff1e4;background:linear-gradient(145deg,#402539,#1d1426 80%);border:1px solid #ffcfa845;border-radius:18px;box-shadow:0 12px 55px #10041980}
+#contact-options::backdrop{background:#0e0719a3;backdrop-filter:blur(6px)}
+#contact-options form button{position:absolute;right:8px;top:7px;background:none;color:inherit;font-size:25px;width:44px;height:44px}
+#contact-options p{color:#f9c9b8;font-size:12px;margin:0}
+#contact-email{font:500 clamp(19px,6vw,26px)/1.3 'Space Grotesk';margin:12px 0 22px;letter-spacing:-.04em;user-select:all;-webkit-user-select:all}
+#contact-options a,#copy-contact{display:flex;width:100%;align-items:center;justify-content:space-between;min-height:48px;border-top:1px solid #ffe4ca33;font:400 16px 'DM Sans';color:inherit}
+#copy-contact{background:#ffe6cf;color:#301d30;justify-content:center;border-radius:24px;margin-top:14px}
+#manual-copy{font-size:13px}
+.footer-top .email-address{min-height:44px;display:inline-flex;align-items:center;gap:.3em}
+#mail-help:not(:empty){font:14px/1.5 "DM Sans",sans-serif;color:#ffdfc8;padding:0 0 14px}
