@@ -21,7 +21,6 @@
 #about {--scene:url(media/bedroom.jpg);--veil:linear-gradient(90deg,#100c1a88,#090717c7 48%,#0e0917d9);--position:50% 41%}
 .footer-top .round,.footer-bottom {border-color:#fff4}
 @media(max-width:740px){
- #films {--position:77% center;--veil:linear-gradient(#0c09168a,#130c19c4)}
  #podcast {--position:24% center;--veil:linear-gradient(#1e101f55,#0d0813cc 50%,#0e0917d6)}
  #about {--position:77% center;--veil:linear-gradient(#0c0714aa,#120b17ce)}
  #atlas {--position:67% center}
@@ -36,7 +35,7 @@
  #podcast {--position:16% center}
 }
 
-:root{--art:url(media/late-train.webp)}:is(#films,#atlas,#transmissions,footer) .backdrop:before{
+:root{--art:url(media/late-train.webp)}:is(#atlas,#transmissions,footer) .backdrop:before{
 background:var(--shade),var(--art) var(--side) / 201% auto no-repeat, #1b1021;
 }
 
@@ -48,14 +47,11 @@ footer{--shade:linear-gradient(90deg,#160d21dd,#180a2340)}
 #films .section-heading{margin-bottom:clamp(44px,13vw,70px)}
 #atlas .section-heading{margin-bottom:20vw}
 #transmissions .collection-controls :is(input,select){background:#190d214d;color:#eee1ec}
-:is(#films,#atlas,#transmissions) .backdrop:before{background-size:auto,201% max(201vw,100%)}
-#films .backdrop:before{background-size:auto,auto,201% max(201vw,107%)}
+:is(#atlas,#transmissions) .backdrop:before{background-size:auto,201% max(201vw,100%)}
 footer{--side:0% 83%}
 #films .film-count,#films .mono{color:#fae6e5;text-shadow:0 1px 4px #1c0b1e}
 #transmissions{--shade:linear-gradient(95deg,#180b21d9,#240f27cb 65%,#18091ea8)}
 
-#films{--bird:url(media/swallow.webp)}#films .backdrop:before{background:var(--shade),var(--bird) center top/100% auto no-repeat,#1b1021}
-#films{--shade:linear-gradient(180deg,#20102c15,#240d2611 22%,#160c21c9 56%,#180c20c7),linear-gradient(90deg,#13091599,transparent 87%)}
 #atlas .brain-layout{background:none;box-shadow:none;border:0;overflow:visible;color:#fff2e7}
 #atlas .constellation-network{border:none;background:none;isolation:isolate;position:relative}
 #atlas .constellation-network:before{inset:-75px -6vw -20px;z-index:-1;opacity:1;background:linear-gradient(#180e2100,#180e21a6 16%,#1a1027ae 75%,#160c20aa);backdrop-filter:blur(3px);mask-image:linear-gradient(transparent,#000 14%,#000 90%,transparent)}
@@ -75,12 +71,7 @@ footer{--side:0% 83%}
 #atlas .topic-panel :is(.eyebrow,p,.map-pick small,#map-count){color:#f2d5cd}
 #atlas .topic-panel :is(.map-pick,.text-link){color:#fff4e8;border-color:#ffdfd136}
 #atlas .topic-panel .type-thumbnail{background:#ffe7db14;color:#ffcfb8}
-#films .backdrop:before{background-position:0 0,0 0,center 9vw;mask-image:linear-gradient(transparent 9vw,#000 18vw,#000 calc(200vw - 3px),transparent 209vw)}
 @media(min-width:601px){
- #films .backdrop:before{
-  background:linear-gradient(90deg,#170f21 0%,#170f21e8 28%,transparent 69%),linear-gradient(0deg,#190f22d9,transparent 80%),var(--bird) right 14% / 73% auto no-repeat,#170f21;
-  mask-image:none
- }
  #films .section-heading{margin-bottom:clamp(64px,8vw,150px)}
  #films .section-intro{max-width:22%;text-shadow:0 1px 5px #160b1c}
  #atlas .section-heading{margin-bottom:clamp(65px,9vw,155px)}
@@ -122,16 +113,6 @@ footer{--side:0% 83%}
 #podcast .backdrop::after {background:linear-gradient(var(--radio),transparent min(30%,var(--fade)),transparent 47%,#21131e80 78%,transparent)}
 #atlas .backdrop::after {background:linear-gradient(var(--rain),transparent var(--fade),transparent calc(100% - 110px),#100e19)}
 
-/* The reflection straddles the floor and the opening sky. */
-.bedroom-hero {position:relative;background:#241422;padding-bottom:13vw}
-@media(min-width:741px){.room-scroll{bottom:12%;text-shadow:0 1px 4px #120b1a}}
-.bedroom-hero::after {content:"";position:absolute;inset:auto 0 0;pointer-events:none;height:19vw;background:linear-gradient(transparent,#241422 35%)}
-.reflection {
- position:absolute;left:0;right:0;top:calc(100% - 19vw);height:calc(19vw + min(9vw,94px));
- z-index:1;pointer-events:none;
- background:url(media/reflection-wide.webp) center/100% 100% no-repeat;
- mask-image:linear-gradient(transparent,#000 19%,#000 68%,transparent);
-}
 .reflection i {
  position:absolute;left:49%;top:20%;width:6%;aspect-ratio:9;
  border-radius:50%;border:1px solid #e6e7b8;opacity:0;
@@ -145,18 +126,47 @@ footer{--side:0% 83%}
  65%,100% {transform:translate(-50%,-50%) scale(1.55);opacity:0}
 }
 @media(prefers-reduced-motion:reduce){.reflection i {animation:none}}
-#films .backdrop::after {background:linear-gradient(#241422,transparent min(9vw,94px),transparent calc(100% - var(--fade)),var(--radio))}
+
+/* One continuous painting from the floor through the films. */
+.bedroom-hero {position:relative;background:#241422;padding-bottom:13vw}
+.room-scroll {bottom:12%;text-shadow:0 1px 4px #120b1a}
+.reflection {
+ position:absolute;inset:auto 0 0;height:19vw;
+ pointer-events:none;z-index:1;
+}
+#films {
+ --overlap:19vw;
+ --landscape:url(media/rain-sky-wide.webp);
+ --sky-height:56.25vw;
+ --dissolve:6vw;
+ overflow:visible;
+ background:#1b1021;
+}
+#films .backdrop {top:calc(-1 * var(--overlap))}
+#films .backdrop::before {
+ top:calc(-1 * var(--overlap));
+ height:calc(100lvh + var(--overlap));
+ background:
+  linear-gradient(transparent 40%,#1b102199 80%,#1b1021) top/100% var(--sky-height) no-repeat,
+  linear-gradient(90deg,#150b1c52,transparent 87%),
+  var(--landscape) center top/100% var(--sky-height) no-repeat,#1b1021;
+ mask-image:linear-gradient(transparent,black var(--dissolve));
+}
+#films .backdrop::after {background:linear-gradient(transparent calc(100% - var(--fade)),var(--radio))}
 @media(max-width:740px){
  .bedroom-hero {padding-bottom:0}
- .bedroom-hero::after {height:26vw;background:linear-gradient(transparent,#372031 68%)}
- .reflection {
-  top:170vw;height:calc(30vw + min(17.06vw,70px));
-  background-image:url(media/reflection.webp);
-  mask-image:linear-gradient(transparent,#000 14%,#000 75%,transparent);
+ #films {
+  --overlap:30vw;
+  --landscape:url(media/rain-sky.webp);
+  --sky-height:227vw;
+  --dissolve:7vw;
  }
- .reflection i {left:48.3%;top:28%;width:20%;border-color:#bce5fd}
- .reflection i:first-child {left:18.5%;top:20%;width:16%;border-color:#dcfda8}
- .reflection i:last-child {left:78%;top:19%;width:14%;border-color:#dcfda8}
- #films .backdrop::after {background:linear-gradient(#372031,#392036) top/100% 20vw no-repeat,linear-gradient(transparent calc(100% - var(--fade)),var(--radio));
-  mask-image:linear-gradient(black 7vw, transparent 20vw, transparent 21vw, black 22vw)}
+ .reflection {height:30vw}
+ .reflection i {left:48.3%;top:41%;width:20%;border-color:#bce5fd}
+ .reflection i:first-child {left:18.5%;top:29%;width:16%;border-color:#dcfda8}
+ .reflection i:last-child {left:78%;top:29%;width:14%;border-color:#dcfda8}
+}
+@media(min-width:430px) and (max-width:740px){
+ #films .section-heading {min-height:calc(80vw - 165px)}
+ .room-scroll {bottom:17%}
 }
