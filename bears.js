@@ -10,7 +10,8 @@
   // Matching kicks in fly.mp3 at 8.180 and 84.5246 seconds, 152 beats apart.
   const firstKick = 8.18;
   const beat = (84.5246 - firstKick) / 152;
-  const opened = performance.now();
+  let beatOrigin = performance.now();
+  let lastPosition = null;
   let waitingForSound = true;
   const hint = document.createElement('span');
   hint.textContent = 'tap for sound';
@@ -31,20 +32,32 @@
     if (waitingForSound) play();
   }
 
+  // Keep moving between media samples, even when the browser's audio clock stalls.
+  function alignBeat() {
+    if (waitingForSound || music.paused) return;
+    const position = music.currentTime;
+    if (!Number.isFinite(position) || position === lastPosition) return;
+    lastPosition = position;
+    const now = performance.now();
+    const origin = now - (position - firstKick) * 1000;
+    if (Math.abs(origin - beatOrigin) > 40) beatOrigin = origin;
+  }
   function dance() {
-    // Start silently when autoplay is blocked. Follow playback as soon as sound starts.
-    const seconds = waitingForSound ? (performance.now() - opened) / 1000 : music.currentTime - firstKick;
-    const beats = seconds / beat;
+    const beats = (performance.now() - beatOrigin) / (beat * 1000);
     const pose = Math.floor(((beats % 2 + 2) % 2) * 7.5);
     pair.style.backgroundPositionX = (pose * 100 / 14) + '%';
     frame = requestAnimationFrame(dance);
   }
   function sync() {
-    cancelAnimationFrame(frame);
     const active = !music.paused && !music.error;
     control.classList.toggle('playing', active);
     for (const button of [control, pair]) button.setAttribute('aria-label', active ? 'Pause music' : 'Play music');
-    if ((active || waitingForSound) && !film.open && !reduced.matches) dance();
+    const dancing = (active || waitingForSound) && !film.open && !reduced.matches;
+    if (dancing && frame == null) dance();
+    if (!dancing && frame != null) {
+      cancelAnimationFrame(frame);
+      frame = null;
+    }
   }
   function play() {
     if (film.open) return;
@@ -67,7 +80,15 @@
     if (music.paused) play();
     else { stopWaiting(); music.pause(); }
   });
-  music.addEventListener('playing', () => { stopWaiting(); sync(); });
+  music.addEventListener('playing', () => {
+    if (music.paused) return;
+    stopWaiting();
+    lastPosition = null;
+    alignBeat();
+    sync();
+  });
+  music.addEventListener('timeupdate', alignBeat);
+  music.addEventListener('seeked', alignBeat);
   music.addEventListener('pause', sync);
   music.addEventListener('error', sync);
   reduced.addEventListener('change', sync);
