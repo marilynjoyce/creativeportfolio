@@ -58,3 +58,15 @@
   .listener .pointer { display:none }
 }
 .pod-arrow { width:.98em; height:.98em; flex:none; margin-left:.32em; opacity:.94 }
+
+.listen-links { display:flex; flex-wrap:wrap; column-gap:inherit; min-width:0 }
+.listen-links a { white-space:nowrap }
+.destinations > div:first-child { align-items:flex-start }
+.destinations > div:first-child > span { flex:none; line-height:44px }
+#stereo .destinations > div:first-child { flex-direction:column }
+#stereo .listen-links { column-gap:12px }
+#stereo .listen-links a { font-size:14px }
+@media(max-width:600px) {
+  .destinations > div:first-child { flex-direction:column }
+  .destinations > div:first-child > span { line-height:24px }
+}
